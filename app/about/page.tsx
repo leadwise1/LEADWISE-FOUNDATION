@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Header from '../../components/Header';
 import { Updates } from '../../components/FoundationControls';
 import s from '../foundation.module.css';
@@ -33,14 +34,14 @@ export default function AboutPage() {
       <section className="py-20 px-4 md:px-8 bg-cream text-navy">
         <div className="container-custom mx-auto max-w-4xl">
           <div className="mb-12 text-center">
-            <h2 className="font-cinzel text-3xl md:text-5xl font-bold mb-4">Our "Why" (The Manifesto)</h2>
-            <h3 className="font-oswald text-2xl md:text-3xl text-peach font-semibold mb-6">
+            <h2 className="font-cinzel text-3xl md:text-5xl font-bold mb-4">Why LeadWise exists</h2>
+            <h3 className="font-oswald text-2xl md:text-3xl text-navy font-semibold mb-6">
               Access Delayed is Opportunity Denied.
             </h3>
           </div>
           <div className="prose prose-lg pt-4 mx-auto font-oswald text-navy/80 space-y-6 text-lg md:text-xl text-center md:text-left">
             <p>
-              <strong className="text-navy font-semibold">The Core Message:</strong> Most workforce programs fail because the system makes quitting the only rational option. We don't believe in a talent shortage; we believe in a friction addiction.
+              A learner may be ready today, yet have to wait for a course, guidance or a chance to practice. We bring those opportunities closer together.
             </p>
             <div className="border-l-4 border-peach pl-6 py-2 my-8">
               <p className="italic text-navy/90 text-2xl font-light leading-snug">
@@ -71,10 +72,10 @@ export default function AboutPage() {
               A former HR director with experience in business management and organizational leadership, she leads the foundation’s workforce development initiatives, technology strategy, and strategic partnerships.
             </p>
             <p>
-              Her work integrates industry-aligned education, professional mentorship, hands-on experience, and verified talent readiness. She also leads the development of AI-powered platforms that support career readiness, skills verification, corporate social responsibility, and skills-based volunteering, including a published Google Cloud Marketplace application.
+              Her work integrates industry-aligned education, professional mentorship, hands-on experience, and verified talent readiness. She also leads the development of AI-powered platforms that support career readiness, skills verification, corporate social responsibility, and skills-based volunteering.
             </p>
             <p>
-              Under her leadership, LeadWise Foundation has expanded its reach to hundreds of learners across 20 U.S. states. She works with employers, educators, technology partners, and community organizations to create accessible pathways from learning to employment.
+              She works with employers, educators, technology partners, and community organizations to create accessible pathways from learning to employment.
             </p>
             <p>
               Shanaz also serves as Lead Organizer of Google Developer Group (GDG) Frisco, Texas.
@@ -112,7 +113,7 @@ export default function AboutPage() {
         <div className="container-custom mx-auto max-w-5xl">
           <div className="mb-16 text-center">
             <h2 className="font-cinzel text-3xl md:text-5xl font-bold mb-4">The LeadWise Way (Our Method)</h2>
-            <h3 className="font-oswald text-2xl md:text-3xl text-peach font-semibold mb-6">
+            <h3 className="font-oswald text-2xl md:text-3xl text-navy font-semibold mb-6">
               We Don’t Just Talk About Change; We Create It.
             </h3>
           </div>
@@ -144,7 +145,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <div className={s.site}><footer className={s.wrap}><a href="/">LeadWise Foundation home</a><a href="/ai-policy">Privacy &amp; AI ethics</a><Updates /></footer></div>
+      <div className={s.site}><footer className={s.wrap}><Link href="/">LeadWise Foundation home</Link><a href="/ai-policy">Privacy &amp; AI ethics</a><Updates /></footer></div>
     </main>
   );
 }

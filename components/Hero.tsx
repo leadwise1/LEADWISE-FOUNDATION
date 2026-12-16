@@ -31,7 +31,7 @@ const Hero: React.FC = () => {
 
             <p className="font-oswald text-lg font-light text-navy tracking-wide animate-fadeInUp">
               At LeadWise Foundation, we believe that for many, help arrives too late. We eliminate
-              the "friction addiction" of traditional programs to provide underrepresented professionals 
+              the &quot;friction addiction&quot; of traditional programs to provide underrepresented professionals
               with immediate access to technical skills, leadership training, and corporate advocacy.
             </p>
 

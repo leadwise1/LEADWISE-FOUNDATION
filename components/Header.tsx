@@ -31,13 +31,6 @@ const Header: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const handleAnchorClick = (e: React.MouseEvent<HTMLAnchorElement>, target: string) => {
-    e.preventDefault()
-    const element = document.querySelector(target)
-    if (element) element.scrollIntoView({ behavior: 'smooth' })
-    setMobileOpen(false)
-  }
-
   return (
     <header className={`fixed w-full top-0 z-50 transition-all duration-300 ${scrolled ? 'bg-navy/95 backdrop-blur-md' : 'bg-navy'}`}>
       <nav className="container-custom">

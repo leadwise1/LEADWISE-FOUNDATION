@@ -1,4 +1,5 @@
 'use client'
+import Link from "next/link";
 import Image from 'next/image'
 import { useState } from 'react'
 import { CheckCircle } from 'lucide-react'
@@ -29,7 +30,7 @@ const Footer: React.FC = () => {
           <h3 className="font-cinzel text-lg font-semibold mb-4">Quick Links</h3>
           <ul className="space-y-2 font-oswald text-cream/80">
             <li>
-              <a href="/" className="hover:text-peach">Home</a>
+              <Link href="/" className="hover:text-peach">Home</Link>
             </li>
             <li>
               <a
@@ -121,7 +122,7 @@ const Footer: React.FC = () => {
             <div className="text-center bg-cream/10 rounded-md p-4 transition-all duration-300">
               <CheckCircle className="w-8 h-8 text-green-400 mx-auto mb-2" />
               <h5 className="font-oswald font-semibold text-peach">Thank You!</h5>
-              <p className="text-sm text-cream/80">You're on the list.</p>
+              <p className="text-sm text-cream/80">You&apos;re on the list.</p>
             </div>
           )}
         </div>
@@ -129,7 +130,7 @@ const Footer: React.FC = () => {
 
       {/* Logo below columns */}
       <div className="text-center mb-6">
-        <a href="/" aria-label="LeadWise Foundation Home">
+        <Link href="/" aria-label="LeadWise Foundation Home">
           <Image
             src="/images/logo.svg"
             alt="LeadWise Foundation Logo"
@@ -137,7 +138,7 @@ const Footer: React.FC = () => {
             height={45}
             className="mx-auto"
           />
-        </a>
+        </Link>
       </div>
 
       {/* Bottom Bar */}

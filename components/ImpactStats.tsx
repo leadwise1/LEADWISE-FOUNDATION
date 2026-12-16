@@ -10,11 +10,6 @@ interface Stat {
   description?: string
 }
 
-const ImpactStats: React.FC = () => {
-  const [isVisible, setIsVisible] = useState(false)
-  const [animatedStats, setAnimatedStats] = useState<Record<string, number>>({})
-  const sectionRef = useRef<HTMLElement>(null)
-
   const stats: Stat[] = [
     { number: '50', label: 'Leaders Trained', suffix: '+', icon: Users, description: 'Engaged & Empowered' },
     { number: '95', label: 'Our Students', suffix: '%', icon: GraduationCap, description: 'Completion Rate' },
@@ -23,23 +18,12 @@ const ImpactStats: React.FC = () => {
     { number: '96', label: 'Interview Rate', suffix: '%', icon: Sparkles, description: 'Secures Within 90 Days' }
   ]
 
+const ImpactStats: React.FC = () => {
+  const [isVisible, setIsVisible] = useState(false)
+  const [animatedStats, setAnimatedStats] = useState<Record<string, number>>({})
+  const sectionRef = useRef<HTMLElement>(null)
+
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true)
-          animateCounters()
-        }
-      },
-      { threshold: 0.2 }
-    )
-
-    if (sectionRef.current) observer.observe(sectionRef.current)
-    return () => {
-      if (sectionRef.current) observer.unobserve(sectionRef.current)
-    }
-  }, [])
-
   const animateCounters = () => {
     stats.forEach((stat) => {
       const target = parseInt(stat.number.replace(/\D/g, ''))
@@ -62,6 +46,23 @@ const ImpactStats: React.FC = () => {
       }, stepTime)
     })
   }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true)
+          animateCounters()
+        }
+      },
+      { threshold: 0.2 }
+    )
+
+    const section = sectionRef.current
+    if (section) observer.observe(section)
+    return () => {
+      observer.disconnect()
+    }
+  }, [])
 
   return (
     <section ref={sectionRef} id="impact" className="relative bg-cream text-navy py-24 overflow-hidden">
@@ -138,7 +139,7 @@ const ImpactStats: React.FC = () => {
             <div className="relative z-10 flex flex-col items-center">
               <Sparkles className="text-peach mb-6 w-8 h-8 opacity-80" />
               <h3 className="font-cinzel text-2xl md:text-3xl font-semibold text-peach mb-6">
-                "Building Tomorrow's Leaders Today"
+                &quot;Building Tomorrow&apos;s Leaders Today&quot;
               </h3>
               <div className="w-24 h-px bg-gradient-to-r from-transparent via-peach/50 to-transparent mb-6"></div>
               <p className="font-oswald text-lg md:text-xl font-light leading-relaxed text-cream/90 max-w-3xl">

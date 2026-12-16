@@ -52,25 +52,60 @@ const paths = [
 ];
 const journey = [
   [
+    "discover",
+    "Discover",
+    "Which careers fit the life you want?",
+    "A job title can hide the day-to-day work. Use AI Career Pathfinder to compare roles with your interests, then take your questions to a mentor.",
+    services + "/pathfinder",
+    "Try Career Pathfinder",
+  ],
+  [
+    "mentorship",
+    "Connect",
+    "What does a Tuesday in this job look like?",
+    "Before investing months in a course, talk to someone in the field. Ask what they do, what’s hard and what they wish they’d known when they started.",
+    mentors,
+    "Meet a mentor",
+  ],
+  [
     "education",
+    "Learn",
     "Education gives you a voice. Skills give you power.",
-    "Explore a career before committing to it. Try a course in data analytics or cybersecurity, then put what you learn to work on a project you can show someone.",
+    "Cost and an unpredictable schedule can put training out of reach. Explore accessible Google Career Certificate pathways through Coursera and choose a pace you can sustain.",
     services + "/courses",
     "Explore free courses",
   ],
   [
-    "mentorship",
+    "belong",
+    "Belong",
     "Brilliance is everywhere, but belonging is rare.",
-    "What does a Tuesday in this job actually look like? Ask a mentor about the decisions they make, the people they work with and what they wish they’d known on day one.",
-    mentors,
-    "Explore mentorship",
+    "When you’re stuck on a lesson, learning alone can turn one question into a long pause. The Community Living Room offers peer encouragement, accountability and live support.",
+    services + "/forum",
+    "Visit the Learning Hub",
   ],
   [
     "innovation",
-    "Certification is a milestone, not the destination.",
-    "Use AI to rehearse an interview or describe a project in your own words. Bring that answer to a mentor who can ask the follow-up question you didn’t expect.",
+    "Practice",
+    "Can you explain what you did and why?",
+    "Knowing the work and talking about it are different skills. In Confidence Lab, rehearse with AI-assisted interview simulations. Use STAR feedback to clarify the situation, task, action and result, then practice with a mentor.",
     services,
     "Explore career tools",
+  ],
+  [
+    "verify",
+    "Verify",
+    "Give your skills a work sample.",
+    "A certificate alone can leave an employer wondering how you solve problems. Put projects and feedback in a professional profile, then describe your contribution in an ATS-friendly résumé and a tailored cover letter.",
+    services + "/resume",
+    "Build your résumé",
+  ],
+  [
+    "transition",
+    "Transition",
+    "Certification is a milestone, not the destination.",
+    "The next step can be hard to see after a course ends. Work with a mentor on your job search, explore career coaching and employer connections, and ask which graduate resources you’re eligible for.",
+    mentors,
+    "Explore career coaching",
   ],
 ];
 function LinkOut({
@@ -137,8 +172,12 @@ export default function Home() {
                   </em>
                 </h1>
                 <p className={s.intro}>
-                  We connect education, mentorship, technology and industry to
-                  help people move from learning to earning.
+                  Building the missing infrastructure between education,
+                  industry expertise and workforce opportunity.
+                  <span>
+                    From learning to earning. From corporate engagement to
+                    measurable impact.
+                  </span>
                 </p>
                 <div className={s.actions}>
                   <a className={s.button} href="#programs">
@@ -212,24 +251,111 @@ export default function Home() {
                   might never happen. In the meantime, bills and family
                   responsibilities keep coming.
                 </p>
-                <details>
+                <details className={s.founderText}>
                   <summary>A word from our founder</summary>
+                  <h3>The certificate was never the dream.</h3>
                   <p>
-                    When you ask a child what they want to be, they’ll tell you
-                    about a life they can imagine. A doctor. A teacher. A
-                    lawyer. The certificate was never the dream.
+                    Ask a child what they want to be when they grow up. They’ll
+                    tell you they want to become a doctor, a lawyer, a teacher
+                    or an engineer.
                   </p>
                   <p>
-                    I started LeadWise to help people move from learning to
-                    earning. Then I wondered, what if you spend all that time
-                    preparing for a career, only to find out the day-to-day work
-                    isn’t the life you pictured?
+                    They envision a future. Education is the means of getting
+                    there.
                   </p>
                   <p>
-                    That’s why we brought mentoring earlier into the journey.
-                    Learners can see the work up close. Employers can see
-                    someone think through a problem. Both get to ask, “Is this a
-                    good fit?”
+                    Yet somewhere along the way, we began treating education
+                    itself as the destination. We celebrate the completion of a
+                    course or the achievement of a certificate without always
+                    asking whether it has brought someone closer to the life
+                    they envisioned.
+                  </p>
+                  <p>That was the thinking behind LeadWise Foundation.</p>
+                  <p>
+                    I wanted to build an organization that walks alongside
+                    individuals from the very beginning of their learning
+                    journey through their transition into meaningful employment.
+                    Not simply providing education, but connecting learning to
+                    earning.
+                  </p>
+                  <p>
+                    <strong>
+                      But as LeadWise evolved, so did my understanding of the
+                      problem.
+                    </strong>
+                  </p>
+                  <p>
+                    What happens when someone invests months or years developing
+                    skills, only to discover that the career they worked toward
+                    looks entirely different from the one they imagined?
+                  </p>
+                  <p>
+                    Why should someone have to reach the destination before
+                    discovering whether it was the right destination for them?
+                  </p>
+                  <p>
+                    That question became the inspiration behind our mentorship
+                    ecosystem.
+                  </p>
+                  <p>
+                    I wanted learners to have access to professionals who could
+                    help them understand the realities of a career before
+                    committing significant time, effort and resources to
+                    pursuing it. To experience the possibilities, ask honest
+                    questions and make informed decisions about their own
+                    futures.
+                  </p>
+                  <p>Then I began looking at the other side of the equation.</p>
+                  <p>
+                    Employers are often expected to make significant hiring
+                    decisions based on a resume, a handful of interviews and a
+                    limited understanding of the individual behind those
+                    credentials.
+                  </p>
+                  <p>
+                    Considering how much of our lives we spend at work, that is
+                    an extraordinary commitment for both the employer and the
+                    employee.
+                  </p>
+                  <p>
+                    What if both could get to know one another before making
+                    that commitment?
+                  </p>
+                  <p>
+                    What if professional engagement could create opportunities
+                    for learners to understand industry expectations, while
+                    allowing enterprises to better understand emerging talent
+                    through meaningful interactions?
+                  </p>
+                  <p>
+                    Not by replacing traditional education, internships or
+                    recruitment, but by building the connections that are often
+                    missing between them.
+                  </p>
+                  <p>That is what LeadWise is working toward today.</p>
+                  <p>
+                    An ecosystem where education has direction, mentorship has
+                    purpose, technology strengthens human connection, and
+                    opportunity is built through mutual understanding.
+                  </p>
+                  <p>
+                    Because success should not simply mean helping someone
+                    obtain a certificate or secure a job. It should mean
+                    empowering people to make informed choices about their
+                    futures while helping organizations discover and develop the
+                    talent they need.
+                  </p>
+                  <p>
+                    <strong>
+                      Education gives you a voice. Skills give you power. The
+                      right connections help you turn that power into
+                      possibility.
+                    </strong>
+                  </p>
+                  <p>
+                    — F. Shanaz Lakhani <br />
+                    Founder & Executive Director <br />
+                    LeadWise Foundation
                   </p>
                 </details>
               </div>
@@ -239,32 +365,35 @@ export default function Home() {
             <div className={s.wrap}>
               <p className={s.label}>The career transition system</p>
               <h2>From learning to earning.</h2>
+              <p className={s.journeyIntro}>
+                A mentor can walk with you from your first question about a
+                career to your first conversation with an employer. Come back
+                whenever your goals change.
+              </p>
               <ol>
-                {[
-                  "Learn",
-                  "Practice",
-                  "Mentor",
-                  "Develop",
-                  "Verify",
-                  "Connect",
-                  "Transition",
-                ].map((step) => (
-                  <li key={step}>{step}</li>
+                {journey.map(([id, step]) => (
+                  <li key={id}>
+                    <a href={"#" + id}>{step}</a>
+                  </li>
                 ))}
               </ol>
-              {journey.map(([id, title, copy, url, cta], i) => (
+              {journey.map(([id, step, title, copy, url, cta], i) => (
                 <article id={id} key={id}>
                   <span>
-                    0{i + 1} / {paths[i].name}
+                    0{i + 1} / {step}
                   </span>
                   <h3>{title}</h3>
                   <div>
                     <p>{copy}</p>
                     <LinkOut href={url}>{cta}</LinkOut>
+                    {id === "verify" && (
+                      <LinkOut href={services + "/cover-letter"}>
+                        Write a cover letter
+                      </LinkOut>
+                    )}
                   </div>
                 </article>
               ))}
-              <LinkOut href={services + "/resume"}>Build your résumé</LinkOut>
             </div>
           </section>
           <div className={s.wrap}>
@@ -272,15 +401,23 @@ export default function Home() {
             <section className={s.split} id="partners">
               <div>
                 <p className={s.label}>Partnerships</p>
-                <h2>
-                  What could we learn about each other before the interview?
-                </h2>
+                <h2>Mutual discovery before mutual commitment.</h2>
+                <p className={s.journeyIntro}>
+                  Universities already have learners. Enterprises already have
+                  expertise. Employers already need talent. LeadWise connects
+                  them through guided conversations that complement internships,
+                  career centers and recruitment programs.
+                </p>
+                <LinkOut href="https://www.linkedin.com/pulse/university-enterprise-gap-isnt-demand-problem-its-f-s-lakhani-cmgwc">
+                  Read our founder’s perspective on the university–enterprise
+                  gap
+                </LinkOut>
               </div>
               <div>
                 {[
                   [
                     "Employers",
-                    "Invite employees to mentor a learner or review a project. Learners get feedback from someone doing the job, and your team sees how they tackle a problem.",
+                    "Mentors can share how their field is changing and learn what emerging talent needs. Charitable mentoring is voluntary guidance. It involves no unpaid job trials or recruitment screening.",
                     partner + "Enterprise%20partnership",
                     "Start a conversation",
                   ],
@@ -298,9 +435,9 @@ export default function Home() {
                   ],
                   [
                     "Enterprise technology",
-                    "Explore LeadWise software for organizations managing mentorship and workforce programs. Commercial services are separate from charitable giving.",
-                    "/services",
-                    "View enterprise services",
+                    "LeadWise Impact Ledger & Talent Agent is a commercial technology initiative. Its design covers mentorship activity tracking, CSR impact reporting, evidence-based skills profiles, workforce readiness measurement and visibility into emerging talent. These are planned capabilities. Commercial inquiries are separate from charitable giving.",
+                    partner + "Impact%20Ledger%20and%20Talent%20Agent",
+                    "Discuss enterprise technology",
                   ],
                 ].map(([title, body, url, cta]) => (
                   <details key={title}>
@@ -313,11 +450,13 @@ export default function Home() {
             </section>
             <Community />
             <section className={s.impact} id="impact">
-              <p className={s.label}>Coursera learning activity</p>
+              <p className={s.label}>
+                Coursera learning activity · Updated summary
+              </p>
               <h2>Behind every number is a person showing up.</h2>
               <div>
                 {[
-                  ["1,038.2", "Total Hours"],
+                  ["1,038.2", "Total recorded learning hours"],
                   ["15.27", "Average Hours per Learner"],
                   ["115.36", "Average Monthly Learning Hours"],
                 ].map(([value, title]) => (
@@ -329,12 +468,70 @@ export default function Home() {
               </div>
               <LearningChart />
               <small>
-                Source: LeadWise Foundation’s Coursera report. These figures
-                measure time spent learning. They do not indicate certifications
-                earned or jobs secured.
+                The three figures above come from the updated Coursera summary.
+                The chart covers only April through October 2026. Hours measure
+                time spent learning. They do not establish certification, job
+                placement or economic mobility.
               </small>
             </section>
             <Voices />
+            <section id="governance" className={s.split}>
+              <div>
+                <p className={s.label}>Governance &amp; transparency</p>
+                <h2>How we’re accountable.</h2>
+                <a
+                  className={s.credential}
+                  href="https://www.guidestar.org/profile/39-3296280"
+                >
+                  <Image
+                    src="/images/candid-2026.svg"
+                    width={108}
+                    height={108}
+                    alt="Candid Platinum Transparency 2026"
+                  />
+                  <span>
+                    2026 Candid Platinum Seal of Transparency{" "}
+                    <ArrowUpRight size={18} />
+                  </span>
+                </a>
+              </div>
+              <div>
+                <h3>LeadWise Foundation</h3>
+                <p>Registered 501(c)(3) nonprofit · EIN 39-3296280</p>
+                <LinkOut href="/about">Meet our leadership</LinkOut>
+                <details>
+                  <summary>Google Cloud program membership</summary>
+                  <p>
+                    Google confirmed membership in Google Cloud Partner
+                    Advantage for letsleadwise.org in July 2026. This is a
+                    program membership, not an endorsement of LeadWise services.
+                  </p>
+                </details>
+                <details>
+                  <summary>Responsible AI</summary>
+                  <p>
+                    AI can help learners explore options and practice
+                    interviews. People decide what fits their lives. Our policy
+                    explains how we approach privacy, fairness and human
+                    oversight.
+                  </p>
+                  <LinkOut href="/ai-policy">Read the AI policy</LinkOut>
+                  <LinkOut href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7515497072951975937/">
+                    Our founder on NVIDIA, AI and robotic companions
+                  </LinkOut>
+                </details>
+                <details>
+                  <summary>Transparent reporting</summary>
+                  <p>
+                    We report learning hours separately from survey responses.
+                    Each survey percentage reflects the people who answered that
+                    question.
+                  </p>
+                  <LinkOut href="#impact">See learning activity</LinkOut>
+                  <LinkOut href="#reviews">Read learner feedback</LinkOut>
+                </details>
+              </div>
+            </section>
             <section className={s.split} id="perspectives">
               <div>
                 <p className={s.label}>Perspectives</p>
@@ -345,8 +542,18 @@ export default function Home() {
                   The University-Enterprise Gap Isn’t a Demand Problem. It’s an
                   Infrastructure Problem.
                 </LinkOut>
+                <LinkOut href="https://blog.letsleadwise.org/blog/opportunity-vs-talent">
+                  What If Talent Wasn’t the Problem—But Opportunity Was?
+                </LinkOut>
+                <LinkOut href="https://blog.letsleadwise.org/blog/ai-gatekeeper-resume-2026">
+                  Get Past the AI Gatekeeper: Why Your Resume Isn’t Getting
+                  Interviews in 2026
+                </LinkOut>
+                <LinkOut href="/services">
+                  Explore LeadWise career services
+                </LinkOut>
                 <LinkOut href="https://blog.letsleadwise.org">
-                  Explore the blog
+                  Visit the LeadWise blog
                 </LinkOut>
               </div>
             </section>
@@ -369,6 +576,9 @@ export default function Home() {
                 <LinkOut href={partner + "Learner%20sponsorship"}>
                   Sponsor a learner
                 </LinkOut>
+                <LinkOut href="https://donation.letsleadwise.org">
+                  How giving helps
+                </LinkOut>
               </div>
             </div>
           </section>
@@ -386,6 +596,7 @@ export default function Home() {
             <a href="/ai-policy">Privacy &amp; AI ethics</a>
             <a href="/user-terms">User terms</a>
             <a href="#impact">Learning activity</a>
+            <a href="#governance">Transparency</a>
           </div>
           <Updates />
           <small>

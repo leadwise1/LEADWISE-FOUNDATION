@@ -53,7 +53,7 @@ const Programs: React.FC = () => {
              Breaking Barriers, Accelerating Careers Now
             </h3>
             <p className="font-oswald text-lg mb-8 leading-relaxed">
-              Born from a personal journey of overcoming systemic obstacles, LeadWise is dedicated to transforming the career paths of underrepresented professionals. We understand that in a crisis, **'later' is too late.** That’s why we offer same-day service to meet immediate career challenges head-on.
+              Born from a personal journey of overcoming systemic obstacles, LeadWise is dedicated to transforming the career paths of underrepresented professionals. We understand that in a crisis, **&apos;later&apos; is too late.** That’s why we offer same-day service to meet immediate career challenges head-on.
             </p>
             
             <div className="border-t border-cream/10 pt-8">

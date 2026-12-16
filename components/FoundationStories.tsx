@@ -37,7 +37,8 @@ export function Partnerships() {
           <p>
             Think back to your first job. What do you wish someone had told you
             before you started? In half an hour, you could help a learner see
-            what the work involves and decide what to try next.
+            what the work involves and decide what to try next. In return, their
+            questions might change how you explain your field to a newcomer.
           </p>
           <a className={s.link} href="https://mentors.letsleadwise.org">
             Explore mentoring <ArrowUpRight size={18} />
@@ -92,10 +93,16 @@ export function Partnerships() {
           <p className={s.label}>Corporate social responsibility</p>
           <h2>What if your CSR hours could build your future workforce?</h2>
           <p>
-            Invite an employee to review a student project. Record what the
-            student demonstrated, the feedback they received and what they
-            changed. That gives both sides something concrete to discuss at the
-            next interview.
+            LeadWise connects employee expertise, skills-based volunteering and
+            structured learner development to help enterprises translate
+            corporate engagement into measurable social impact and stronger
+            talent pipelines.
+          </p>
+          <p>
+            <strong>LeadWise Impact Ledger &amp; Talent Agent</strong> is our
+            planned enterprise software for documenting mentorship and helping
+            employers see the skills learners demonstrate. Explore the proposed
+            capabilities under Enterprise technology below.
           </p>
           <div className={s.tiles}>
             <span>
@@ -150,6 +157,14 @@ export function Community() {
         <div className={s.gdg}>
           <p className={s.label}>Community spotlight</p>
           <h2>Google Developer Group Frisco</h2>
+          <p>
+            <strong>194 community members</strong>
+          </p>
+          <p>
+            GDG Frisco is an independent developer community led by F. Shanaz
+            Lakhani, founder of LeadWise Foundation. It operates independently
+            of LeadWise. Participation does not imply Google endorsement.
+          </p>
           <p>
             Bring an idea, a project or a question. Meet developers and other
             learners in North Texas who enjoy working through technical

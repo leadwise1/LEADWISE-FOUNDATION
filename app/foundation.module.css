@@ -1,9 +1,9 @@
 .site {
-  --ink: #192128;
-  --lime: #c1fc51;
-  --sky: #d5e9fc;
-  --sage: #dceedd;
-  --peach: #ffe1cc;
+  --ink: #242d34;
+  --lime: #c5f467;
+  --sky: #d7e5fa;
+  --sage: #d5ebdd;
+  --peach: #f5decf;
   color: var(--ink);
   background: white;
   font-size: 17px;
@@ -134,7 +134,7 @@
   height: 0.21em;
   left: 0;
   bottom: -0.045em;
-  color: #b5f542;
+  color: #c5f467;
 }
 .intro {
   font-size: clamp(18px, 1.5vw, 23px);
@@ -1129,4 +1129,48 @@
   .feedback b {
     font-size: 34px;
   }
+}
+
+.intro span {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.86em;
+  font-weight: 550;
+  color: var(--ink);
+}
+.journeyIntro {
+  max-width: 720px;
+  margin: 22px 0;
+  color: #435460;
+}
+.system ol a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.system article:nth-of-type(3n + 2) span {
+  background: var(--sage);
+}
+.system article:nth-of-type(3n) span {
+  background: var(--peach);
+}
+.founderText h3 {
+  margin-top: 28px;
+}
+.credential {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  max-width: 450px;
+  font-weight: 600;
+  margin-top: 34px;
+}
+.credential svg {
+  display: inline;
+}
+.credential:hover {
+  text-decoration: underline;
+}
+.site :focus-visible {
+  outline: 3px solid #22659b;
+  outline-offset: 4px;
 }

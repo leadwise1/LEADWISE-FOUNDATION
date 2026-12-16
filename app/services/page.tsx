@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { 
   Menu, 
@@ -17,7 +18,6 @@ import {
   TrendingUp,
   Zap,
   Heart,
-  Globe
 } from "lucide-react";
 
 // Updated Features: "Organic Growth" Copy + "Emerald/Peach" Gradients
@@ -30,7 +30,7 @@ const features = [
   },
   {
     title: "Narrative Architect",
-    desc: "Your story matters. Our AI helps you translate your unique life experiences into professional language that resonates with recruiters and passes automated filters.",
+    desc: "Your story matters. Our AI helps you translate your unique life experiences into professional language that resonates with recruiters and is easy for applicant tracking systems to read.",
     icon: <FileText className="text-white" size={32} />,
     gradient: "from-slate-700 via-slate-600 to-teal-500" // Slate to Teal
   },
@@ -48,13 +48,13 @@ const features = [
   },
   {
     title: "Impact Measurement",
-    desc: "For our partners: Real-time dashboards that track skill acquisition and placement rates, allowing you to visualize the tangible impact of your scholarship funds.",
+    desc: "Our reporting separates recorded learning activity from certifications and employment outcomes.",
     icon: <Users className="text-white" size={32} />,
     gradient: "from-slate-700 via-slate-600 to-emerald-600" // Slate to Peach
   },
   {
     title: "Equitable Profiling",
-    desc: "Technology designed for fairness. Our bias-reduction algorithms ensure that a candidate's skills shine brighter than their demographics.",
+    desc: "Describe the work you did, the choices you made and what you learned. Give employers examples they can discuss with you.",
     icon: <Shield className="text-white" size={32} />,
     gradient: "from-emerald-900 via-slate-800 to-slate-700" // Deep Forest
   }
@@ -113,16 +113,16 @@ export default function ServicesPage() {
       {/* HEADER NAVIGATION */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-white/5">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-3">
+          <Link href="/" className="flex items-center gap-3">
              <div className="text-2xl font-bold tracking-wide text-white" style={{fontFamily: 'Cinzel, serif'}}>
                LeadWise
              </div>
-          </a>
+          </Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8 text-sm tracking-widest font-medium">
-            <a href="/#about" className="text-white/60 hover:text-emerald-400 transition-colors">ABOUT</a>
-            <a href="/#programs" className="text-white/60 hover:text-emerald-400 transition-colors">PROGRAMS</a>
+            <Link href="/#about" className="text-white/60 hover:text-emerald-400 transition-colors">ABOUT</Link>
+            <Link href="/#programs" className="text-white/60 hover:text-emerald-400 transition-colors">PROGRAMS</Link>
             <a 
               href="https://services.letsleadwise.org"
               // VISUAL CHANGE: Button is now Outline/Green
@@ -145,8 +145,8 @@ export default function ServicesPage() {
         {isMobileMenuOpen && (
           <div className="md:hidden bg-slate-950 border-t border-white/10 absolute w-full left-0">
             <div className="px-6 py-6 space-y-4 flex flex-col items-center">
-              <a href="/#about" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>ABOUT</a>
-              <a href="/#programs" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>PROGRAMS</a>
+              <Link href="/#about" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>ABOUT</Link>
+              <Link href="/#programs" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>PROGRAMS</Link>
               <a href="https://services.letsleadwise.org" className="bg-white/10 text-white px-8 py-3 rounded-full font-bold w-full text-center">
                 CAREER TOOLS
               </a>
@@ -182,11 +182,11 @@ export default function ServicesPage() {
           </h1>
           
           <p className="text-white/70 text-xl md:text-2xl leading-relaxed mb-6 max-w-3xl mx-auto font-light">
-            Talent is everywhere, but opportunity is not. <span className="text-emerald-400 font-semibold">Coach Leo</span> is the 24/7 mentor dedicated to unlocking your potential.
+            Talent is everywhere, but opportunity is not. <span className="text-emerald-400 font-semibold">Coach Leo</span> offers a place to practice before a conversation with a human mentor.
           </p>
           
           <p className="text-white/50 text-base md:text-lg leading-relaxed mb-12 max-w-3xl mx-auto">
-             We combine enterprise-grade AI with a nonprofit heart. Powered by Google Gemini, built for equity, and designed to help you tell your story.
+             Start with a career question, practice explaining a skill and bring your draft to a mentor for feedback.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -209,16 +209,16 @@ export default function ServicesPage() {
           {/* Stats Bar */}
           <div className="grid grid-cols-3 gap-8 mt-16 max-w-3xl mx-auto border-t border-white/5 pt-8">
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-2">24/7</div>
-              <div className="text-white/40 text-sm tracking-widest uppercase">Access</div>
+              <div className="text-3xl md:text-4xl font-bold text-white mb-2">Explore</div>
+              <div className="text-white/40 text-sm tracking-widest uppercase">Career options</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-2">100+</div>
-              <div className="text-white/40 text-sm tracking-widest uppercase">Career Paths</div>
+              <div className="text-3xl md:text-4xl font-bold text-white mb-2">Practice</div>
+              <div className="text-white/40 text-sm tracking-widest uppercase">Interviews</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-2">0%</div>
-              <div className="text-white/40 text-sm tracking-widest uppercase">Bias</div>
+              <div className="text-3xl md:text-4xl font-bold text-white mb-2">Prepare</div>
+              <div className="text-white/40 text-sm tracking-widest uppercase">Applications</div>
             </div>
           </div>
         </div>
