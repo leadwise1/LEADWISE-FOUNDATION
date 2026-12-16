@@ -87,8 +87,8 @@
   transition: transform 0.2s;
 }
 .donate {
-  background: var(--ink);
-  color: white;
+  background: var(--lime);
+  color: var(--ink);
   padding: 12px 23px;
   gap: 9px;
   font-size: 15px;
@@ -274,12 +274,12 @@
   margin-top: 18px;
 }
 .system {
-  background: var(--ink);
-  color: white;
+  background: var(--lime);
+  color: var(--ink);
 }
 .system :is(.label, .link),
 .system article span {
-  color: var(--lime);
+  color: #244627;
 }
 .system ol {
   display: flex;
@@ -290,16 +290,16 @@
 .system li:not(:last-child):after {
   content: "→";
   margin-left: 14px;
-  color: var(--lime);
+  color: #244627;
 }
 .system article {
   grid-template-columns: 18% 32% 42%;
   gap: 4%;
-  border-top: 1px solid #ffffff42;
+  border-top: 1px solid #19212845;
   padding: 38px 0;
 }
 .system article p {
-  color: #e6ebef;
+  color: #253922;
 }
 .impact {
   background: var(--sky);
