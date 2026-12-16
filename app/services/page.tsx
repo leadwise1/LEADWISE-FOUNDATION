@@ -124,11 +124,11 @@ export default function ServicesPage() {
             <a href="/#about" className="text-white/60 hover:text-emerald-400 transition-colors">ABOUT</a>
             <a href="/#programs" className="text-white/60 hover:text-emerald-400 transition-colors">PROGRAMS</a>
             <a 
-              href="https://app.letsleadwise.org" 
+              href="https://services.letsleadwise.org"
               // VISUAL CHANGE: Button is now Outline/Green
               className="border border-white/20 hover:border-emerald-400 text-white px-6 py-2 rounded-full hover:bg-white/5 transition-all font-semibold"
             >
-              LAUNCH APP
+              CAREER TOOLS
             </a>
           </div>
 
@@ -147,8 +147,8 @@ export default function ServicesPage() {
             <div className="px-6 py-6 space-y-4 flex flex-col items-center">
               <a href="/#about" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>ABOUT</a>
               <a href="/#programs" className="text-white/80 hover:text-emerald-600" onClick={() => setIsMobileMenuOpen(false)}>PROGRAMS</a>
-              <a href="https://app.letsleadwise.org" className="bg-white/10 text-white px-8 py-3 rounded-full font-bold w-full text-center">
-                LAUNCH APP
+              <a href="https://services.letsleadwise.org" className="bg-white/10 text-white px-8 py-3 rounded-full font-bold w-full text-center">
+                CAREER TOOLS
               </a>
             </div>
           </div>
@@ -191,11 +191,11 @@ export default function ServicesPage() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a 
-              href="https://app.letsleadwise.org/login.html#signup" 
+              href="https://services.letsleadwise.org"
               // Button is white with dark text, hovers to Emerald tint
               className="group relative px-10 py-5 rounded-full font-bold text-lg overflow-hidden bg-white text-slate-950 hover:bg-emerald-50 transition-all flex items-center justify-center gap-3"
             >
-              Explore the Technology
+              Explore Career Tools
               <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a 
@@ -342,10 +342,10 @@ export default function ServicesPage() {
                 </div>
 
                 <a 
-                  href="https://app.letsleadwise.org" 
+                  href="https://services.letsleadwise.org"
                   className="inline-flex items-center gap-2 text-white font-bold hover:text-emerald-600 transition-colors"
                 >
-                  Experience the Interface
+                  Explore Career Tools
                   <ArrowRight size={20} />
                 </a>
               </div>
@@ -412,10 +412,10 @@ export default function ServicesPage() {
           </p>
           
           <a 
-            href="https://app.letsleadwise.org/login.html#signup" 
+            href="https://services.letsleadwise.org"
             className="inline-flex items-center gap-3 bg-gradient-to-r from-emerald-600 to-teal-500 text-white px-12 py-5 rounded-full font-bold text-lg hover:shadow-lg hover:shadow-emerald-900/20 transition-all hover:scale-105"
           >
-            Launch Career App
+            Explore Career Tools
             <Sparkles size={20} />
           </a>
         </div>
