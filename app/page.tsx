@@ -451,14 +451,14 @@ export default function Home() {
             <Community />
             <section className={s.impact} id="impact">
               <p className={s.label}>
-                Coursera learning activity · Updated summary
+                Coursera learning activity · All time as of December 16, 2026
               </p>
               <h2>Behind every number is a person showing up.</h2>
               <div>
                 {[
-                  ["1,038.2", "Total recorded learning hours"],
-                  ["15.27", "Average Hours per Learner"],
-                  ["115.36", "Average Monthly Learning Hours"],
+                  ["1,038.91", "Total recorded learning hours"],
+                  ["15.28", "Average Hours per Learner"],
+                  ["115.43", "Average Monthly Learning Hours"],
                 ].map(([value, title]) => (
                   <p key={title}>
                     <strong>{value}</strong>
@@ -468,7 +468,7 @@ export default function Home() {
               </div>
               <LearningChart />
               <small>
-                The three figures above come from the updated Coursera summary.
+                Coursera’s all-time summary was updated December 16, 2026 at 4:32 PM CST.
                 The chart covers only April through October 2026. Hours measure
                 time spent learning. They do not establish certification, job
                 placement or economic mobility.

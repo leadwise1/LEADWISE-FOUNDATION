@@ -110,7 +110,7 @@ export function Voices() {
     <section id="reviews" className={s.voices}>
       <p className={s.label}>Community voices</p>
       <h2>Would learners recommend LeadWise?</h2>
-      <p>LeadWise Learner Voice and Impact Survey · {total} responses</p>
+      <p>LeadWise Learner Voice and Impact Survey · {total} responses · November 6–December 2, 2026</p>
       <article className={s.feedback}>
         <section aria-label="Recommendation results">
           <figure
