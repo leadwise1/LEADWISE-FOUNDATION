@@ -52,15 +52,8 @@
   width: 65px;
 }
 .brand span {
-  font-size: 11px;
-  letter-spacing: 0.19em;
-  text-transform: uppercase;
   align-self: start;
-  font-weight: 600;
-}
-
-.brand span {
-  margin-top: 5px;
+  margin-top: 1px;
 }
 .site nav div {
   gap: clamp(20px, 2.5vw, 46px);
@@ -467,10 +460,6 @@
     font-size: 20px;
     column-gap: 7px;
   }
-  .brand span {
-    font-size: 9px;
-    margin-top: 3px;
-  }
   .brand img {
     width: 48px;
   }
@@ -548,9 +537,6 @@
   }
   .brand {
     font-size: 18px;
-  }
-  .brand span {
-    font-size: 8px;
   }
   .donate {
     padding: 9px 12px;
