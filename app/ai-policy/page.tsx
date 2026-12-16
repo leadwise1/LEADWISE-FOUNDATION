@@ -6,7 +6,7 @@ export default function AIPolicy() {
   return (
     <main className="bg-cream min-h-screen py-24">
       <div className="container-custom max-w-4xl">
-        <h1 className="font-cinzel text-4xl font-bold mb-4 text-navy">AI Ethics & Governance Policy</h1>
+        <h1 className="font-cinzel text-4xl font-bold mb-4 text-navy">Privacy Policy & AI Ethics</h1>
         <p className="font-oswald text-navy/60 mb-12 italic text-sm">
           LeadWise Foundation is a 501(c)(3) nonprofit. This policy ensures our technology serves our mission of equity.
         </p>

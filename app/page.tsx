@@ -382,7 +382,8 @@ export default function Home() {
           </div>
           <div>
             <h3>Governance & transparency</h3>
-            <a href="/ai-policy">AI ethics & governance</a>
+            <a href="/about">About us</a>
+            <a href="/ai-policy">Privacy &amp; AI ethics</a>
             <a href="/user-terms">User terms</a>
             <a href="#impact">Learning activity</a>
           </div>

@@ -17,7 +17,7 @@ const navItems = [
   { href: 'https://services.letsleadwise.org/resume', label: 'Resume Builder', external: true, ariaLabel: 'Access Resume Builder (external site)' },
   { href: 'https://services.letsleadwise.org/courses', label: 'Free Courses', external: true, ariaLabel: 'Access Free Courses (external site)' },
   { href: 'https://blog.letsleadwise.org', label: 'Blog', external: true, ariaLabel: 'Read LeadWise Blog (external site)' },
-  { href: 'https://donation.letsleadwise.org', label: 'Donate', external: true, ariaLabel: 'Donate to LeadWise Foundation (external site)' },
+  { href: 'https://www.paypal.com/donate?hosted_button_id=P42LVGGTL8BYU', label: 'Donate', external: true, ariaLabel: 'Donate to LeadWise Foundation (external site)' },
 ]
 
 const Header: React.FC = () => {
