@@ -295,14 +295,25 @@
   color: #253922;
 }
 .impact {
+  padding: 4% 0;
+}
+.impact > div p {
+  padding: clamp(18px, 2vw, 36px);
   background: var(--sky);
-  border-radius: 28px;
-  padding: 5%;
+  border-radius: 22px;
+}
+.impact > div p:nth-child(2) {
+  background: var(--sage);
+}
+.impact > div p:last-child {
+  background: var(--lime);
 }
 .impact h2 {
   max-width: 19em;
 }
 .impact > div {
+  gap: 16px;
+  align-items: stretch;
   grid-template-columns: repeat(3, 1fr);
   margin: 42px 0;
 }
@@ -499,7 +510,7 @@
     width: 32px;
   }
   .impact {
-    padding: 32px 24px;
+    padding: 32px 0;
   }
   .impact > div {
     grid-template-columns: 1fr;
@@ -555,4 +566,306 @@
   background: white;
   font-size: 14px;
   padding: 8px 2px;
+}
+.feature,
+.note {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6%;
+  align-items: center;
+  margin: clamp(64px, 7vw, 114px) auto;
+}
+.feature h2,
+.note h2 {
+  font-size: clamp(34px, 3.3vw, 54px);
+}
+.feature p:not(.label),
+.note p:not(.label) {
+  margin: 22px 0;
+}
+.minute {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+.minute b {
+  background: var(--lime);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  flex: 0 0 clamp(92px, 9vw, 136px);
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-size: clamp(42px, 4vw, 60px);
+  font-weight: 600;
+  line-height: 1;
+}
+.minute small,
+.events small {
+  display: block;
+  font-weight: 450;
+  font-size: 14px;
+  margin-top: 6px;
+}
+.minute h2 {
+  font-size: clamp(26px, 2.45vw, 40px);
+}
+.questions p:not(.label),
+.questions strong {
+  display: block;
+  padding: 16px 22px;
+  margin: 9px 0;
+  background: #f1f5f2;
+  border-radius: 14px;
+  font-style: italic;
+}
+.questions strong {
+  background: var(--sage);
+  font-style: normal;
+  font-weight: 550;
+}
+.bridge,
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 12px;
+}
+.bridge > div,
+.tiles span,
+.map > div {
+  background: var(--sky);
+  padding: clamp(16px, 1.75vw, 30px);
+  border-radius: 20px;
+}
+.bridge > div:nth-child(2) {
+  background: var(--sage);
+}
+.bridge > svg,
+.bridge > div:nth-last-child(-n + 2) {
+  grid-column: 1/-1;
+  text-align: center;
+}
+.bridge > svg {
+  width: 100%;
+  height: clamp(58px, 6vw, 90px);
+}
+.bridge > div:nth-last-child(2),
+.csr {
+  background: var(--lime);
+}
+.bridge > div:last-child {
+  background: white;
+  padding-bottom: 0;
+}
+.bridge > div:last-child svg {
+  margin: auto;
+}
+.bridge h3 {
+  font-size: clamp(22px, 2vw, 34px);
+  margin: 10px 0;
+}
+.gdg,
+.csr {
+  border-radius: 28px;
+  padding: clamp(24px, 3vw, 50px);
+}
+.gdg {
+  background: var(--sky);
+}
+.tiles {
+  gap: 12px;
+  margin: 26px 0;
+}
+.tiles span {
+  background: white;
+  font-weight: 530;
+  padding: 18px;
+  border-radius: 14px;
+}
+.tiles svg {
+  margin-bottom: 10px;
+}
+.csr .button {
+  background: white;
+}
+.csr .button,
+.gdg .button {
+  justify-content: center;
+  text-align: center;
+}
+.feature .button svg {
+  flex-shrink: 0;
+}
+.note {
+  border-block: 1px solid #ccd5d6;
+  padding: clamp(40px, 5vw, 84px) 0;
+}
+.note blockquote {
+  font-weight: 580;
+  font-style: italic;
+  font-size: clamp(23px, 2vw, 32px);
+  line-height: 1.32;
+  letter-spacing: -0.03em;
+}
+.note h2:after {
+  content: "";
+  display: block;
+  margin-top: 25px;
+  width: 84px;
+  height: 6px;
+  border-radius: 9px;
+  background: var(--lime);
+}
+.events li {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: clamp(18px, 1.5vw, 23px);
+  font-weight: 560;
+  padding: 18px 0;
+  line-height: 1.28;
+}
+.events li + li {
+  border-top: 1px solid #dee5e7;
+}
+.events time {
+  padding: 10px 0;
+  text-align: center;
+  flex: 0 0 78px;
+  font-size: 13px;
+  background: var(--sage);
+  text-transform: uppercase;
+  border-radius: 16px;
+}
+.events b {
+  display: block;
+  font-size: 32px;
+  line-height: 1.1;
+}
+.events li:nth-child(2) time {
+  background: var(--sky);
+}
+.events li:nth-child(3) time,
+.map > div:nth-child(2) {
+  background: var(--peach);
+}
+.events li:last-child time {
+  background: #ebf9cd;
+}
+.map {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  gap: 24px 10px;
+  isolation: isolate;
+  text-align: center;
+  font-size: 14px;
+}
+.map:before,
+.map:after {
+  content: "";
+  position: absolute;
+  inset: 12% 49.8%;
+  background: #a0abad;
+  z-index: -1;
+}
+.map:after {
+  inset: 49.8% 10%;
+}
+.map > div {
+  display: grid;
+  align-content: center;
+  padding: 18px 9px;
+}
+.map > div:first-child,
+.map > div:last-child {
+  grid-column: 1/-1;
+  justify-self: center;
+  width: 58%;
+}
+.map > div:nth-child(3) {
+  background: var(--lime);
+}
+.map > div:nth-child(4) {
+  background: var(--sage);
+}
+.map > div:last-child {
+  background: white;
+  border: 2px solid var(--lime);
+}
+.map b {
+  display: block;
+  font-size: clamp(17px, 1.4vw, 24px);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  margin: 5px 0;
+}
+.map small {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+@media (max-width: 950px) {
+  .feature,
+  .note {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .bridge,
+  .map {
+    max-width: 630px;
+    width: 100%;
+    margin: auto;
+  }
+}
+@media (max-width: 540px) {
+  .bridge > div,
+  .tiles span {
+    font-size: 14px;
+    padding: 14px;
+  }
+  .bridge h3 {
+    font-size: clamp(16px, 4.8vw, 22px);
+  }
+  .minute {
+    gap: 12px;
+  }
+  .minute b {
+    flex-basis: 76px;
+    font-size: 34px;
+  }
+  .minute small {
+    font-size: 12px;
+  }
+  .minute h2 {
+    font-size: 23px;
+  }
+  .tiles span {
+    overflow-wrap: anywhere;
+  }
+  .map {
+    font-size: 12px;
+    gap: 20px 6px;
+    grid-template-columns: 1fr 1.32fr 1fr;
+  }
+  .map > div {
+    padding: 14px 5px;
+    border-radius: 14px;
+  }
+  .map b {
+    font-size: clamp(14px, 4vw, 18px);
+  }
+  .map > div:last-child {
+    width: 75%;
+  }
+  .events li {
+    gap: 14px;
+  }
+  .events time {
+    flex-basis: 65px;
+  }
+  .feature .button {
+    padding: 14px;
+    gap: 8px;
+  }
 }

@@ -1,3 +1,8 @@
+import {
+  Community,
+  Partnerships,
+  Mission,
+} from "../components/FoundationStories";
 import Image from "next/image";
 import localFont from "next/font/local";
 import {
@@ -262,6 +267,7 @@ export default function Home() {
             </div>
           </section>
           <div className={s.wrap}>
+            <Partnerships />
             <section className={s.split} id="partners">
               <div>
                 <p className={s.label}>Partnerships</p>
@@ -304,14 +310,15 @@ export default function Home() {
                 ))}
               </div>
             </section>
+            <Community />
             <section className={s.impact} id="impact">
-              <p className={s.label}>Our impact</p>
+              <p className={s.label}>Coursera learning activity</p>
               <h2>Behind every number is a person showing up.</h2>
               <div>
                 {[
-                  ["1,038.2", "Total recorded learning hours"],
-                  ["15.27", "Average hours per learner"],
-                  ["115.36", "Average monthly learning hours"],
+                  ["1,038.2", "Total Hours"],
+                  ["15.27", "Average Hours per Learner"],
+                  ["115.36", "Average Monthly Learning Hours"],
                 ].map(([value, title]) => (
                   <p key={title}>
                     <strong>{value}</strong>
@@ -320,9 +327,9 @@ export default function Home() {
                 ))}
               </div>
               <small>
-                Source: LeadWise learning activity report. These figures measure
-                time spent learning. They do not indicate certifications earned
-                or jobs secured.
+                Source: LeadWise Foundation’s Coursera report. These figures
+                measure time spent learning. They do not indicate certifications
+                earned or jobs secured.
               </small>
             </section>
             <Voices />
@@ -341,6 +348,9 @@ export default function Home() {
                 </LinkOut>
               </div>
             </section>
+          </div>
+          <div className={s.wrap}>
+            <Mission />
           </div>
           <section className={s.giving} id="cta">
             <div className={s.wrap}>

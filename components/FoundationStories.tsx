@@ -1,0 +1,236 @@
+import {
+  ArrowDown,
+  ArrowUpRight,
+  School,
+  Building2,
+  Clock,
+  ChartNoAxesCombined,
+  CircleCheck,
+  Network,
+  CodeXml,
+  BrainCircuit,
+  Users,
+  Presentation,
+} from "lucide-react";
+import s from "../app/foundation.module.css";
+
+const events = [
+  ["12", "Dec", "10", "Google Cloud Skill Badge Study Jam"],
+  ["11", "Nov", "18", "AI Attacks Systems Through Identities"],
+  ["09", "Sep", "10", "From Zero to Hero — AI-Powered Flutter Apps"],
+  ["09", "Sep", "02", "Legacy Code Migration Using AI Orchestration"],
+];
+export function Partnerships() {
+  return (
+    <>
+      <section id="conversation" className={s.feature}>
+        <div>
+          <p className={s.label}>The power of 30 minutes</p>
+          <div className={s.minute}>
+            <b>
+              30<small>Minutes</small>
+            </b>
+            <h2>
+              Sometimes, all it takes is a conversation with the right person.
+            </h2>
+          </div>
+          <p>
+            Think back to your first job. What do you wish someone had told you
+            before you started? In half an hour, you could help a learner see
+            what the work involves and decide what to try next.
+          </p>
+          <a className={s.link} href="https://mentors.letsleadwise.org">
+            Explore mentoring <ArrowUpRight size={18} />
+          </a>
+        </div>
+        <div className={s.questions}>
+          {[
+            "What does this job actually look like?",
+            "What skills do you use every day?",
+            "Here’s something I built. What am I missing?",
+            "What would make me more employable?",
+          ].map((q) => (
+            <p key={q}>“{q}”</p>
+          ))}
+          <strong>
+            Your everyday expertise could be someone else’s missing piece.
+          </strong>
+        </div>
+      </section>
+      <section id="collaboration" className={s.feature}>
+        <div className={s.bridge}>
+          <div>
+            <School />
+            <h3>Universities</h3>Students bring emerging skills and questions
+            from the classroom.
+          </div>
+          <div>
+            <Building2 />
+            <h3>Enterprises</h3>Professionals bring experience and real problems
+            to solve.
+          </div>
+          <svg viewBox="0 0 300 55" aria-hidden>
+            <path
+              d="M75 0V15Q75 26 86 26H214Q225 26 225 15V0M150 26V51M144 45L150 51L156 45"
+              fill="none"
+              stroke="#89969b"
+              strokeWidth="2"
+            />
+            <circle cx="150" cy="26" r="4" fill="currentColor" />
+          </svg>
+          <div>
+            <h3>LeadWise Foundation</h3>We connect students and professionals
+            through mentoring, project feedback and guided practice.
+          </div>
+          <div>
+            <ArrowDown />
+            <h3>Shared opportunity</h3>Students see how their skills translate
+            to work. Employers see how students approach a challenge.
+          </div>
+        </div>
+        <div className={s.csr}>
+          <p className={s.label}>Corporate social responsibility</p>
+          <h2>What if your CSR hours could build your future workforce?</h2>
+          <p>
+            Invite an employee to review a student project. Record what the
+            student demonstrated, the feedback they received and what they
+            changed. That gives both sides something concrete to discuss at the
+            next interview.
+          </p>
+          <div className={s.tiles}>
+            <span>
+              <Clock />
+              Skills-based volunteering
+            </span>
+            <span>
+              <ChartNoAxesCombined />
+              Impact reporting
+            </span>
+            <span>
+              <CircleCheck />
+              Evidence of skills
+            </span>
+            <span>
+              <Network />
+              Talent development
+            </span>
+          </div>
+          <a
+            className={s.button}
+            href="mailto:partnerships@letsleadwise.org?subject=Institutional%20partnership"
+          >
+            Become an institutional partner <ArrowUpRight size={18} />
+          </a>
+        </div>
+      </section>
+    </>
+  );
+}
+export function Community() {
+  return (
+    <>
+      <section className={s.note} id="founder">
+        <div>
+          <p className={s.label}>A note from our founder</p>
+          <h2>Belonging before brilliance.</h2>
+        </div>
+        <div>
+          <blockquote>
+            “Sometimes the best thing you can build isn’t just the project. It’s
+            the confidence and relationships that come from building it
+            together.”
+          </blockquote>
+          <p>
+            We want people to feel free to ask questions, share unfinished
+            ideas, learn from mistakes and build alongside one another.
+          </p>
+        </div>
+      </section>
+      <section className={s.feature} id="community">
+        <div className={s.gdg}>
+          <p className={s.label}>Community spotlight</p>
+          <h2>Google Developer Group Frisco</h2>
+          <p>
+            Bring an idea, a project or a question. Meet developers and other
+            learners in North Texas who enjoy working through technical
+            challenges together.
+          </p>
+          <div className={s.tiles}>
+            <span>
+              <CodeXml />
+              Hands-on technical labs
+            </span>
+            <span>
+              <BrainCircuit />
+              AI & cloud workshops
+            </span>
+            <span>
+              <Users />
+              Professional networking
+            </span>
+            <span>
+              <Presentation />
+              Industry expert sessions
+            </span>
+          </div>
+          <a className={s.button} href="https://gdg.community.dev/gdg-frisco/">
+            Explore GDG Frisco <ArrowUpRight size={18} />
+          </a>
+        </div>
+        <div>
+          <h3>Recent community activities</h3>
+          <ul className={s.events}>
+            {events.map(([num, month, day, title]) => (
+              <li key={title}>
+                <time dateTime={`2026-${num}-${day}`}>
+                  {month}
+                  <b>{day}</b>2026
+                </time>
+                <span>
+                  {title}
+                  <small>Past GDG community event</small>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </>
+  );
+}
+export function Mission() {
+  return (
+    <section className={s.feature} id="mission">
+      <div>
+        <p className={s.label}>How we work together</p>
+        <h2>One mission. Connected contributions.</h2>
+        <p>
+          A learner brings a project. A mentor takes time to review it. A donor
+          helps cover the cost of training. Each contribution helps someone take
+          the next step toward work they want to do.
+        </p>
+        <a className={s.link} href="#cta">
+          Support a learner <ArrowDown size={18} />
+        </a>
+      </div>
+      <div className={s.map}>
+        <div>
+          <b>Learners</b>Time and determination
+        </div>
+        <div>
+          <b>Donors</b>Resources for learning
+        </div>
+        <div>
+          <b>LeadWise Foundation</b>Connects people and support
+        </div>
+        <div>
+          <b>Industry</b>Expertise and feedback
+        </div>
+        <div>
+          <small>Our shared goal</small>
+          <b>Economic mobility</b>
+        </div>
+      </div>
+    </section>
+  );
+}
