@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { ArrowLeft, ArrowRight, Menu, X, Pause, Play } from "lucide-react";
-import { reviews } from "./ReviewsData";
+
 import s from "../app/foundation.module.css";
 
 export function Navigation() {
@@ -69,6 +69,28 @@ export function Updates() {
     </div>
   );
 }
+// LeadWise Learner Voice and Impact Survey, December 2026 snapshot.
+// Only aggregate responses and selected anonymous excerpts belong in this preview.
+const responses = [
+  ["Extremely likely", 13],
+  ["Likely", 1],
+  ["Neutral", 0],
+  ["Unlikely", 0],
+  ["Extremely unlikely", 0],
+] as const;
+const total = responses.reduce((sum, [, count]) => sum + count, 0);
+const percent = ((100 * responses[0][1]) / total).toFixed(1);
+const reviews = [
+  "Course access has helped to improve skills",
+  "Thanks for all the support!",
+  "It was a good opportunity to learn the basics of AI through this course. I would love to do an intermediate level course to broaden my horizon.",
+  "Creating WhatsApp group was a great idea for quick communication.",
+  "Thank you for the experience!",
+  "Definitely be waiting for more Courses. Please include cloud services modules",
+  "Great help from Leadwise offered to us. Really appreciated.",
+  "Looking forward to access more courses",
+];
+
 export function Voices() {
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -87,38 +109,63 @@ export function Voices() {
   return (
     <section id="reviews" className={s.voices}>
       <p className={s.label}>Community voices</p>
-      <blockquote aria-live={playing ? "off" : "polite"}>
-        “{reviews[index].content}”
-        <cite>
-          {reviews[index].name} · {reviews[index].title} at{" "}
-          {reviews[index].company} · {reviews[index].rating}/5
-        </cite>
-      </blockquote>
-      <div>
-        <button aria-label="Previous review" onClick={() => move(-1)}>
-          <ArrowLeft />
-        </button>
-        <button
-          aria-label={playing ? "Pause reviews" : "Play reviews"}
-          onClick={() => setPlaying(!playing)}
-        >
-          {playing ? <Pause size={16} /> : <Play size={16} />}
-        </button>
-        <select
-          aria-label="Choose review"
-          value={index}
-          onChange={(e) => move(Number(e.target.value) - index)}
-        >
-          {reviews.map((review, i) => (
-            <option key={i} value={i}>
-              {i + 1} of {reviews.length}
-            </option>
-          ))}
-        </select>
-        <button aria-label="Next review" onClick={() => move(1)}>
-          <ArrowRight />
-        </button>
-      </div>
+      <h2>Would learners recommend LeadWise?</h2>
+      <p>LeadWise Learner Voice and Impact Survey · {total} responses</p>
+      <article className={s.feedback}>
+        <section aria-label="Recommendation results">
+          <figure
+            style={{
+              background: `conic-gradient(var(--lime) ${percent}%, #82b7eb 0)`,
+            }}
+          >
+            <figcaption>
+              <b>{percent}%</b>Extremely likely
+            </figcaption>
+          </figure>
+          <dl>
+            {responses.map(([answer, count]) => (
+              <div key={answer}>
+                <dt>{answer}</dt>
+                <dd>{count}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+        <section aria-label="Anonymous learner comments">
+          <blockquote aria-live={playing ? "off" : "polite"}>
+            “{reviews[index]}”<cite>Anonymous survey response</cite>
+          </blockquote>
+          <div>
+            <button aria-label="Previous review" onClick={() => move(-1)}>
+              <ArrowLeft />
+            </button>
+            <button
+              aria-label={playing ? "Pause reviews" : "Play reviews"}
+              onClick={() => setPlaying(!playing)}
+            >
+              {playing ? <Pause size={16} /> : <Play size={16} />}
+            </button>
+            <select
+              aria-label="Choose review"
+              value={index}
+              onChange={(e) => move(Number(e.target.value) - index)}
+            >
+              {reviews.map((review, i) => (
+                <option key={i} value={i}>
+                  {i + 1} of {reviews.length}
+                </option>
+              ))}
+            </select>
+            <button aria-label="Next review" onClick={() => move(1)}>
+              <ArrowRight />
+            </button>
+          </div>
+        </section>
+      </article>
+      <p>
+        Learners valued quick answers in the WhatsApp group and asked for
+        intermediate AI courses and cloud services modules.
+      </p>
     </section>
   );
 }
