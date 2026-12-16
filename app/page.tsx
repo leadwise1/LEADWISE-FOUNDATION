@@ -502,8 +502,8 @@ export default function Home() {
                 <details>
                   <summary>Google Cloud &amp; Workspace credentials</summary>
                   <p>
-                    The Google partner account is registered to <strong>LeadWise Joint Venture Corp</strong>.
-                    Its designations are separate from LeadWise Foundation’s nonprofit status.
+                    LeadWise Foundation participates in Google’s partner programs.
+                    The levels below apply to specific products and activities.
                   </p>
                   <dl className={s.programs}>
                     <div>
@@ -515,7 +515,7 @@ export default function Home() {
                       <dd>Google Cloud Platform, Google Workspace, Google Workspace for Education and Chrome</dd>
                     </div>
                   </dl>
-                  <p>These designations describe the company’s program participation. They do not imply Google endorsement of the Foundation.</p>
+                  <p>Program participation does not imply Google endorsement of the Foundation.</p>
                 </details>
                 <details>
                   <summary>Responsible AI</summary>
