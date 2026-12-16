@@ -91,9 +91,6 @@ const reviews = [
   "Thanks",
   "All good",
   "😘",
-  "N/a",
-  "What",
-  "AK",
 ];
 
 export function Voices() {

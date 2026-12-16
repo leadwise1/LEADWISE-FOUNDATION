@@ -230,6 +230,11 @@
 .split {
   padding: clamp(65px, 8vw, 128px) 0;
 }
+.split[id="about"] > div:last-child {
+  align-self: center;
+  text-align: center;
+  text-wrap: balance;
+}
 .system ~ .wrap .split,
 .editorial,
 .giving,
