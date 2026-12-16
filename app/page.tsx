@@ -11,6 +11,9 @@ import {
   ArrowUpRight,
   GraduationCap,
   Heart,
+  Network,
+  Compass,
+  FileSearch,
   MessagesSquare,
   Orbit,
 } from "lucide-react";
@@ -30,6 +33,27 @@ const give = "https://www.paypal.com/donate?hosted_button_id=P42LVGGTL8BYU";
 const services = "https://services.letsleadwise.org";
 const mentors = "https://mentors.letsleadwise.org";
 const partner = "mailto:partnerships@letsleadwise.org?subject=";
+const marketplace = "https://console.cloud.google.com/marketplace/product/leadwise-marketplace-prod/leadwisementors-495903-82d00.endpoints.leadwise-marketplace-prod.cloud.goog";
+const perspectives = [
+  {
+    topic: "Workforce infrastructure",
+    title: "The University-Enterprise Gap Isn’t a Demand Problem. It’s an Infrastructure Problem.",
+    href: "https://www.linkedin.com/pulse/university-enterprise-gap-isnt-demand-problem-its-f-s-lakhani-cmgwc",
+    icon: Network,
+  },
+  {
+    topic: "Access to opportunity",
+    title: "What If Talent Wasn’t the Problem—But Opportunity Was?",
+    href: "https://blog.letsleadwise.org/blog/opportunity-vs-talent",
+    icon: Compass,
+  },
+  {
+    topic: "Career preparation",
+    title: "Get Past the AI Gatekeeper: Why Your Resume Isn’t Getting Interviews in 2026",
+    href: "https://blog.letsleadwise.org/blog/ai-gatekeeper-resume-2026",
+    icon: FileSearch,
+  },
+];
 const paths = [
   {
     name: "Education",
@@ -102,7 +126,7 @@ const journey = [
   [
     "transition",
     "Transition",
-    "Certification is a milestone, not the destination.",
+    "Certification is a milestone. Not the destination.",
     "The next step can be hard to see after a course ends. Work with a mentor on your job search, explore career coaching and employer connections, and ask which graduate resources you’re eligible for.",
     mentors,
     "Explore career coaching",
@@ -138,10 +162,10 @@ export default function Home() {
             LeadWise<span>Foundation</span>
           </a>
           <Navigation />
-          <a className={s.donate} href={give}>
-            <Heart size={17} />
-            Donate
-          </a>
+          <div className={s.headerActions}>
+            <a href={give}><Heart size={16} aria-hidden /> Donate</a>
+            <a className={s.donate} href="#partners">Partner with Us</a>
+          </div>
         </header>
         <main>
           <div className={s.wrap}>
@@ -366,9 +390,8 @@ export default function Home() {
               <p className={s.label}>The career transition system</p>
               <h2>From learning to earning.</h2>
               <p className={s.journeyIntro}>
-                A mentor can walk with you from your first question about a
-                career to your first conversation with an employer. Come back
-                whenever your goals change.
+                Every stage of our career transition system exists to address a
+                barrier between human potential and economic independence.
               </p>
               <ol>
                 {journey.map(([id, step]) => (
@@ -435,7 +458,7 @@ export default function Home() {
                   ],
                   [
                     "Enterprise technology",
-                    "LeadWise Impact Ledger & Talent Agent is a commercial technology initiative. Its design covers mentorship activity tracking, CSR impact reporting, evidence-based skills profiles, workforce readiness measurement and visibility into emerging talent. These are planned capabilities. Commercial inquiries are separate from charitable giving.",
+                    "LeadWise Impact Ledger & Talent Agent is available through Google Cloud Marketplace. Employers can track volunteer hours, report on mentorship activity and review skills records in talent dashboards. Additional AI tools for mentorship and skills assessment are under evaluation. Software subscriptions are separate from charitable donations.",
                     partner + "Impact%20Ledger%20and%20Talent%20Agent",
                     "Discuss enterprise technology",
                   ],
@@ -443,6 +466,9 @@ export default function Home() {
                   <details key={title}>
                     <summary>{title}</summary>
                     <p>{body}</p>
+                    {title === "Enterprise technology" && (
+                      <LinkOut href={marketplace}>View on Google Cloud Marketplace</LinkOut>
+                    )}
                     <LinkOut href={url}>{cta}</LinkOut>
                   </details>
                 ))}
@@ -542,29 +568,22 @@ export default function Home() {
                 </details>
               </div>
             </section>
-            <section className={s.split} id="perspectives">
-              <div>
-                <p className={s.label}>Perspectives</p>
-                <h2>Ideas from LeadWise.</h2>
+            <section className={s.editorial} id="perspectives">
+              <p className={s.label}>Perspectives</p>
+              <h2>Ideas from LeadWise.</h2>
+              <div className={s.articles}>
+                {perspectives.map(({ topic, title, icon: Icon, href }) => (
+                  <a key={href} href={href}>
+                    <Icon size={30} aria-hidden />
+                    <span>{topic}</span>
+                    <h3>{title}</h3>
+                    <strong>Read perspective <ArrowUpRight size={18} aria-hidden /></strong>
+                  </a>
+                ))}
               </div>
-              <div>
-                <LinkOut href="https://www.linkedin.com/pulse/university-enterprise-gap-isnt-demand-problem-its-f-s-lakhani-cmgwc">
-                  The University-Enterprise Gap Isn’t a Demand Problem. It’s an
-                  Infrastructure Problem.
-                </LinkOut>
-                <LinkOut href="https://blog.letsleadwise.org/blog/opportunity-vs-talent">
-                  What If Talent Wasn’t the Problem—But Opportunity Was?
-                </LinkOut>
-                <LinkOut href="https://blog.letsleadwise.org/blog/ai-gatekeeper-resume-2026">
-                  Get Past the AI Gatekeeper: Why Your Resume Isn’t Getting
-                  Interviews in 2026
-                </LinkOut>
-                <LinkOut href="/services">
-                  Explore LeadWise career services
-                </LinkOut>
-                <LinkOut href="https://blog.letsleadwise.org">
-                  Visit the LeadWise blog
-                </LinkOut>
+              <div className={s.actions}>
+                <LinkOut href="https://blog.letsleadwise.org">Explore all LeadWise insights</LinkOut>
+                <LinkOut href="/services">Explore LeadWise career services</LinkOut>
               </div>
             </section>
           </div>
@@ -593,26 +612,48 @@ export default function Home() {
             </div>
           </section>
         </main>
-        <footer className={s.wrap}>
-          <div>
-            <h3>LeadWise Foundation</h3>
-            <a href="mailto:mentor@letsleadwise.org">mentor@letsleadwise.org</a>
-            <a href="tel:+14692151049">+1 (469) 215-1049</a>
-            <a href="https://www.linkedin.com/in/leadwisejvc">LinkedIn</a>
+        <footer>
+          <div className={s.wrap}>
+            <h2>LeadWise Foundation</h2>
+            <p>Education gives you a voice. Skills give you power.</p>
+            <div className={s.directory}>
+              <div>
+                <h3>Our ecosystem</h3>
+                {[
+                  ["Learner services", services],
+                  ["Mentorship platform", mentors],
+                  ["Enterprise solutions", marketplace],
+                  ["LeadWise blog", "https://blog.letsleadwise.org"],
+                  ["Giving & sponsorship", "https://donation.letsleadwise.org"],
+                  ["GDG Frisco", "https://gdg.community.dev/gdg-frisco/"],
+                ].map(([name, url]) => (
+                  <a key={url} href={url}>{name} <ArrowUpRight size={16} aria-hidden /></a>
+                ))}
+              </div>
+              <div>
+                <h3>Our foundation</h3>
+                <a href="/about">About us</a>
+                <a href="/about#founder-name">Leadership</a>
+                <a href="#governance">Governance</a>
+                <a href="/ai-policy">Privacy &amp; responsible AI</a>
+                <a href="#impact">Learning activity</a>
+                <a href="https://www.guidestar.org/profile/39-3296280">Transparency <ArrowUpRight size={16} aria-hidden /></a>
+              </div>
+              <div>
+                <h3>Contact</h3>
+                <a href="mailto:mentor@letsleadwise.org">mentor@letsleadwise.org</a>
+                <a href="tel:+14692151049">+1 (469) 215-1049</a>
+                <a href="https://www.linkedin.com/in/leadwisejvc">LinkedIn <ArrowUpRight size={16} aria-hidden /></a>
+                <a href="#partners">Partner with Us</a>
+                <a href={give}>Donate with PayPal <ArrowUpRight size={16} aria-hidden /></a>
+              </div>
+              <Updates />
+            </div>
+            <small>
+              © {new Date().getFullYear()} LeadWise Foundation · 501(c)(3)
+              nonprofit · EIN 39-3296280 · <a href="/user-terms">User terms</a>
+            </small>
           </div>
-          <div>
-            <h3>Governance & transparency</h3>
-            <a href="/about">About us</a>
-            <a href="/ai-policy">Privacy &amp; AI ethics</a>
-            <a href="/user-terms">User terms</a>
-            <a href="#impact">Learning activity</a>
-            <a href="#governance">Transparency</a>
-          </div>
-          <Updates />
-          <small>
-            © {new Date().getFullYear()} LeadWise Foundation · 501(c)(3)
-            nonprofit · EIN 39-3296280
-          </small>
         </footer>
       </div>
     </div>

@@ -121,10 +121,10 @@ export function Partnerships() {
             talent pipelines.
           </p>
           <p>
-            <strong>LeadWise Impact Ledger &amp; Talent Agent</strong> is our
-            planned enterprise software for documenting mentorship and helping
-            employers see the skills learners demonstrate. Explore the proposed
-            capabilities under Enterprise technology below.
+            <strong>LeadWise Impact Ledger &amp; Talent Agent</strong> is
+            commercial software available on Google Cloud Marketplace. Teams
+            can match mentors with learners, track volunteer hours and report
+            on the skills learners demonstrate.
           </p>
           <div className={s.tiles}>
             <span>
