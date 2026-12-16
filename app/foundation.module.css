@@ -852,6 +852,16 @@
   border-radius: 9px;
   background: var(--lime);
 }
+.archive summary {
+  cursor: pointer;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: #ebf9cd;
+  font-weight: 650;
+}
+.archive summary:hover {
+  background: var(--lime);
+}
 .events li {
   display: flex;
   align-items: center;

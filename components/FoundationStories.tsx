@@ -15,11 +15,33 @@ import {
 import s from "../app/foundation.module.css";
 
 const events = [
-  ["12", "Dec", "10", "Google Cloud Skill Badge Study Jam"],
-  ["11", "Nov", "18", "AI Attacks Systems Through Identities"],
-  ["09", "Sep", "10", "From Zero to Hero — AI-Powered Flutter Apps"],
-  ["09", "Sep", "02", "Legacy Code Migration Using AI Orchestration"],
+  ["2026-12-10", "GDG Frisco Study Jam: Earn a Google Cloud Skill Badge"],
+  ["2026-11-18", "GDG Cloud Southlake #58: Sal Mineo: AI Attacks Systems Through Identities. See How to Stop It."],
+  ["2026-09-10", "GDG Frisco Build Night: From Zero to Hero — AI-Powered Flutter Apps"],
+  ["2026-09-02", "Legacy Code Migration Using AI Orchestration"],
+  ["2026-08-31", "Mastering AI App Development with Cynthia Jiang"],
+  ["2026-08-07", "GDG Frisco x Stripe Dallas: Startup Week Tech Meet"],
+  ["2026-06-30", "GDG Frisco Build Night: AI for Career Acceleration & Developer Growth"],
+  ["2025-10-29", "GDG Cloud Southlake #47: Bala Desikan: Build Autonomous Agentic AI Apps on GCP"],
+  ["2025-10-18", "AI Innovations: Latest Google Cloud Tools"],
+  ["2025-02-08", "Info Session: Associate Cloud Engineer Certification Course"],
+  ["2024-08-28", "GDG Cloud Southlake #35: Aravind Iyengar: The Role of AI in Cyber Risk Management"],
 ];
+
+function eventRow([date, title]: string[]) {
+  const [year, , day] = date.split("-");
+  const month = new Date(date).toLocaleString("en-US", { month: "short", timeZone: "UTC" });
+  return (
+    <li key={date}>
+      <time dateTime={date}>
+        {month}
+        <b>{day}</b>{year}
+      </time>
+      <span>{title}</span>
+    </li>
+  );
+}
+
 export function Partnerships() {
   return (
     <>
@@ -161,9 +183,7 @@ export function Community() {
             <strong>194 community members</strong>
           </p>
           <p>
-            GDG Frisco is an independent developer community led by F. Shanaz
-            Lakhani, founder of LeadWise Foundation. It operates independently
-            of LeadWise. Participation does not imply Google endorsement.
+            F. Shanaz Lakhani, founder of LeadWise Foundation, serves as GDG Lead Organizer for Frisco. GDG Frisco is an independent developer community. Participation does not imply Google endorsement.
           </p>
           <p>
             Bring an idea, a project or a question. Meet developers and other
@@ -193,21 +213,12 @@ export function Community() {
           </a>
         </div>
         <div>
-          <h3>Recent community activities</h3>
-          <ul className={s.events}>
-            {events.map(([num, month, day, title]) => (
-              <li key={title}>
-                <time dateTime={`2026-${num}-${day}`}>
-                  {month}
-                  <b>{day}</b>2026
-                </time>
-                <span>
-                  {title}
-                  <small>Past GDG community event</small>
-                </span>
-              </li>
-            ))}
-          </ul>
+          <h3>Past community events</h3>
+          <ul className={s.events}>{events.slice(0, 4).map(eventRow)}</ul>
+          <details className={s.archive}>
+            <summary>Earlier events ({events.length - 4})</summary>
+            <ul className={s.events}>{events.slice(4).map(eventRow)}</ul>
+          </details>
         </div>
       </section>
     </>
