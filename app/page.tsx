@@ -1,3 +1,4 @@
+import LearningChart from "./LearningChart";
 import {
   Community,
   Partnerships,
@@ -326,6 +327,7 @@ export default function Home() {
                   </p>
                 ))}
               </div>
+              <LearningChart />
               <small>
                 Source: LeadWise Foundation’s Coursera report. These figures
                 measure time spent learning. They do not indicate certifications
