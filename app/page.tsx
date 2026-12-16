@@ -500,12 +500,22 @@ export default function Home() {
                 <p>Registered 501(c)(3) nonprofit · EIN 39-3296280</p>
                 <LinkOut href="/about">Meet our leadership</LinkOut>
                 <details>
-                  <summary>Google Cloud program membership</summary>
+                  <summary>Google Cloud &amp; Workspace credentials</summary>
                   <p>
-                    Google confirmed membership in Google Cloud Partner
-                    Advantage for letsleadwise.org in July 2026. This is a
-                    program membership, not an endorsement of LeadWise services.
+                    The Google partner account is registered to <strong>LeadWise Joint Venture Corp</strong>.
+                    Its designations are separate from LeadWise Foundation’s nonprofit status.
                   </p>
+                  <dl className={s.programs}>
+                    <div>
+                      <dt>Premier Level · Build · Global</dt>
+                      <dd>Google Cloud Platform and Google Workspace</dd>
+                    </div>
+                    <div>
+                      <dt>Partner Level · Service and Sell · North America</dt>
+                      <dd>Google Cloud Platform, Google Workspace, Google Workspace for Education and Chrome</dd>
+                    </div>
+                  </dl>
+                  <p>These designations describe the company’s program participation. They do not imply Google endorsement of the Foundation.</p>
                 </details>
                 <details>
                   <summary>Responsible AI</summary>

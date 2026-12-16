@@ -1174,3 +1174,16 @@
   outline: 3px solid #22659b;
   outline-offset: 4px;
 }
+.programs > div {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--sky);
+}
+.programs > div:last-child {
+  background: var(--sage);
+}
+.programs dt {
+  font-weight: 650;
+  margin-bottom: 5px;
+}
