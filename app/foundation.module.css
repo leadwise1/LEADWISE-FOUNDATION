@@ -1277,8 +1277,68 @@
 .system article:nth-of-type(3n) span {
   background: var(--peach);
 }
-.founderText h3 {
-  margin-top: 28px;
+.founderText {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: start;
+  gap: 7%;
+  background: var(--peach);
+  padding: clamp(24px, 4vw, 64px);
+  border-radius: 28px;
+  margin-bottom: clamp(50px, 5.45vw, 89px);
+}
+.founderText .byline {
+  margin-top: 26px;
+  font-size: 16px;
+}
+.founderText p + p,
+.founderText details p {
+  margin-top: 16px;
+}
+.founderText > div:last-child > p:nth-child(2) {
+  font-size: clamp(21px, 1.75vw, 27px);
+  line-height: 1.28;
+  letter-spacing: -0.035em;
+  font-weight: 580;
+}
+.founderText summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  margin-top: 24px;
+  border-top: 1px solid #c7ad9e;
+  padding-top: 16px;
+  font-weight: 620;
+  list-style: none;
+}
+.founderText summary::-webkit-details-marker,
+.founderText details[open] summary span:first-child,
+.founderText details:not([open]) summary span:last-child {
+  display: none;
+}
+.founderText summary::after {
+  content: "+";
+  font-size: 24px;
+  line-height: 1.2;
+}
+.founderText details[open] summary::after {
+  content: "−";
+}
+@media (min-width: 951px) and (min-height: 600px) {
+  .founderText > div:first-child {
+    position: sticky;
+    top: 36px;
+  }
+}
+@media (max-width: 950px) {
+  .founderText {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+  .founderText h2 { font-size: clamp(32px, 6vw, 46px); }
+  .founderText .byline { margin-top: 16px; }
 }
 .credential {
   display: flex;

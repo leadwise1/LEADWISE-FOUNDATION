@@ -160,7 +160,7 @@ export function Community() {
     <>
       <section className={s.note} id="founder">
         <div>
-          <p className={s.label}>A note from our founder</p>
+          <p className={s.label}>Our community philosophy</p>
           <h2>Belonging before brilliance.</h2>
         </div>
         <div>

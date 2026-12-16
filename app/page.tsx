@@ -275,33 +275,52 @@ export default function Home() {
                   might never happen. In the meantime, bills and family
                   responsibilities keep coming.
                 </p>
-                <details className={s.founderText}>
-                  <summary>A word from our founder</summary>
-                  <h3>The certificate was never the dream.</h3>
-                  <p>
-                    Ask a child what they want to be when they grow up. They’ll
-                    tell you they want to become a doctor, a lawyer, a teacher
-                    or an engineer.
-                  </p>
-                  <p>
-                    They envision a future. Education is the means of getting
-                    there.
-                  </p>
-                  <p>
-                    Yet somewhere along the way, we began treating education
-                    itself as the destination. We celebrate the completion of a
-                    course or the achievement of a certificate without always
-                    asking whether it has brought someone closer to the life
-                    they envisioned.
-                  </p>
-                  <p>That was the thinking behind LeadWise Foundation.</p>
-                  <p>
-                    I wanted to build an organization that walks alongside
-                    individuals from the very beginning of their learning
-                    journey through their transition into meaningful employment.
-                    Not simply providing education, but connecting learning to
-                    earning.
-                  </p>
+              </div>
+            </section>
+            <section
+              className={s.founderText}
+              id="founders-perspective"
+              aria-labelledby="founders-heading"
+            >
+              <div>
+                <p className={s.label}>Founder’s Perspective</p>
+                <h2 id="founders-heading">The certificate was never the dream.</h2>
+                <p className={s.byline}>
+                  <strong>F. Shanaz Lakhani</strong>
+                  <br />
+                  Founder &amp; Executive Director
+                </p>
+              </div>
+              <div>
+                <p>
+                  Ask a child what they want to be when they grow up. They’ll
+                  tell you they want to become a doctor, a lawyer, a teacher
+                  or an engineer.
+                </p>
+                <p>
+                  They envision a future. Education is the means of getting
+                  there.
+                </p>
+                <p>
+                  Yet somewhere along the way, we began treating education
+                  itself as the destination. We celebrate the completion of a
+                  course or the achievement of a certificate without always
+                  asking whether it has brought someone closer to the life
+                  they envisioned.
+                </p>
+                <p>That was the thinking behind LeadWise Foundation.</p>
+                <p>
+                  I wanted to build an organization that walks alongside
+                  individuals from the very beginning of their learning
+                  journey through their transition into meaningful employment.
+                  Not simply providing education, but connecting learning to
+                  earning.
+                </p>
+                <details>
+                  <summary>
+                    <span>Read the full founder’s message</span>
+                    <span>Show excerpt only</span>
+                  </summary>
                   <p>
                     <strong>
                       But as LeadWise evolved, so did my understanding of the
