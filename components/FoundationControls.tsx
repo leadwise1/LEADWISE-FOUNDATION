@@ -70,25 +70,30 @@ export function Updates() {
   );
 }
 // LeadWise Learner Voice and Impact Survey, December 2026 snapshot.
-// Only aggregate responses and selected anonymous excerpts belong in this preview.
+// Published percentages, rounded to one decimal place.
 const responses = [
-  ["Extremely likely", 13],
-  ["Likely", 1],
+  ["Extremely likely", 92.9],
+  ["Likely", 7.1],
   ["Neutral", 0],
   ["Unlikely", 0],
   ["Extremely unlikely", 0],
 ] as const;
-const total = responses.reduce((sum, [, count]) => sum + count, 0);
-const percent = ((100 * responses[0][1]) / total).toFixed(1);
+const percent = responses[0][1];
 const reviews = [
-  "Course access has helped to improve skills",
+  "Course access has helped to improve skills\nLooking forward to access more courses",
   "Thanks for all the support!",
-  "It was a good opportunity to learn the basics of AI through this course. I would love to do an intermediate level course to broaden my horizon.",
-  "Creating WhatsApp group was a great idea for quick communication.",
-  "Thank you for the experience!",
-  "Definitely be waiting for more Courses. Please include cloud services modules",
+  "It was a good opportunity to learn the basics of AI through this course. I would love to do an intermediate level course to broaden my horizon. Creating WhatsApp group was a great idea for quick communication. Thank you",
+  "Thank you for the experience!\nDefinitely be waiting for more Courses. Please include cloud services modules",
   "Great help from Leadwise offered to us. Really appreciated.",
-  "Looking forward to access more courses",
+  "I really appreciate the help that you provided. It came at a difficult time in my life.",
+  "Love the course the way it break down and thanks to Leadwise always ready to help!",
+  "Having a good time",
+  "Thanks",
+  "All good",
+  "😘",
+  "N/a",
+  "What",
+  "AK",
 ];
 
 export function Voices() {
@@ -96,12 +101,12 @@ export function Voices() {
   const [playing, setPlaying] = useState(false);
   useEffect(() => {
     if (!playing) return;
-    const timer = setInterval(
+    const timer = setTimeout(
       () => setIndex((i) => (i + 1) % reviews.length),
-      8000,
+      Math.max(8000, reviews[index].split(/\s+/).length * 400),
     );
-    return () => clearInterval(timer);
-  }, [playing]);
+    return () => clearTimeout(timer);
+  }, [playing, index]);
   function move(delta: number) {
     setPlaying(false);
     setIndex((i) => (i + delta + reviews.length) % reviews.length);
@@ -110,7 +115,7 @@ export function Voices() {
     <section id="reviews" className={s.voices}>
       <p className={s.label}>Community voices</p>
       <h2>Would learners recommend LeadWise?</h2>
-      <p>LeadWise Learner Voice and Impact Survey · {total} responses · November 6–December 2, 2026</p>
+      <p>LeadWise Learner Voice and Impact Survey · November 6–December 2, 2026</p>
       <article className={s.feedback}>
         <section aria-label="Recommendation results">
           <figure
@@ -123,10 +128,10 @@ export function Voices() {
             </figcaption>
           </figure>
           <dl>
-            {responses.map(([answer, count]) => (
+            {responses.map(([answer, percentage]) => (
               <div key={answer}>
                 <dt>{answer}</dt>
-                <dd>{count}</dd>
+                <dd>{percentage}%</dd>
               </div>
             ))}
           </dl>
@@ -152,7 +157,7 @@ export function Voices() {
             >
               {reviews.map((review, i) => (
                 <option key={i} value={i}>
-                  {i + 1} of {reviews.length}
+                  {review.length > 32 ? review.slice(0, 30).trimEnd() + "…" : review}
                 </option>
               ))}
             </select>

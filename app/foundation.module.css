@@ -1201,6 +1201,7 @@
   gap: 10px;
 }
 .feedback blockquote {
+  white-space: pre-line;
   font-size: clamp(22px, 1.8vw, 30px);
   font-weight: 520;
 }
@@ -1209,6 +1210,9 @@
   margin: 18px 0 0;
 }
 .feedback select {
+  width: clamp(92px, 28vw, 172px);
+  min-width: 0;
+  text-overflow: ellipsis;
   background: transparent;
 }
 .feedback + p:last-child {
