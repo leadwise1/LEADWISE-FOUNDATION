@@ -1,3 +1,4 @@
+import EmployerMarquee from "../components/EmployerMarquee";
 import LearningChart from "./LearningChart";
 import {
   Community,
@@ -242,6 +243,7 @@ export default function Home() {
                 </svg>
               </div>
             </section>
+            <EmployerMarquee />
             <section
               className={s.paths}
               id="programs"
