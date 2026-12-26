@@ -521,6 +521,15 @@ export default function Home() {
                 placement or economic mobility.
               </small>
             </section>
+            <a href="/stories/more-than-a-promotion" className={s.learnerStory}>
+              <Image src="/images/maya-basketball.webp" width={1448} height={1086} alt="" />
+              <div>
+                <p className={s.label}>Learner story</p>
+                <h2>More Than a Promotion</h2>
+                <p>How cybersecurity training gave one single mom her time back.</p>
+                <span className={s.link}>Read Maya’s story <ArrowUpRight size={18} aria-hidden /></span>
+              </div>
+            </a>
             <Voices />
             <section id="governance" className={s.split}>
               <div>
