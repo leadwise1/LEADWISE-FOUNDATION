@@ -1,6 +1,10 @@
-'use client'
-
 import { Shield, Users, Eye, Scale } from 'lucide-react'
+
+export const metadata = {
+  title: "Privacy & AI Ethics | LeadWise Foundation",
+  description: "Read how LeadWise Foundation protects learner privacy and guides responsible use of AI in its programs.",
+  alternates: { canonical: "/ai-policy" },
+};
 
 export default function AIPolicy() {
   return (

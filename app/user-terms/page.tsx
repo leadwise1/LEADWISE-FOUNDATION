@@ -1,6 +1,12 @@
 import React from 'react'
 import { ShieldCheckIcon, UserGroupIcon, EyeIcon, ScaleIcon, EnvelopeIcon } from '@heroicons/react/24/outline'
 
+export const metadata = {
+  title: "User Terms | LeadWise Foundation",
+  description: "Read the terms for using LeadWise Foundation services, including user responsibilities and acceptable use.",
+  alternates: { canonical: "/user-terms" },
+};
+
 export default function UserTermsPage() {
   return (
     <main className="bg-cream min-h-screen py-24 px-6 md:px-24 text-navy">

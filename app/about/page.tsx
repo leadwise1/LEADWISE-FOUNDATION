@@ -4,7 +4,8 @@ import { Updates } from '../../components/FoundationControls';
 import s from '../foundation.module.css';
 
 export const metadata = {
-  title: "The Heart of LeadWise | About Us",
+  title: "About LeadWise Foundation | Mission & Leadership",
+  alternates: { canonical: "/about" },
   description: "Learn about LeadWise Foundation’s mission, founder Shanaz Lakhani, and approach to workforce development.",
 }
 

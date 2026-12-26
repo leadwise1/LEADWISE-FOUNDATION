@@ -1,3 +1,4 @@
+import { siteUrl, organization } from "../../seo";
 import Image from "next/image";
 import localFont from "next/font/local";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -13,7 +14,8 @@ const headline = "More Than a Promotion:";
 const subtitle = "How Cybersecurity Training Gave One Single Mom Her Time Back";
 
 export const metadata = {
-  title: headline + " " + subtitle + " | LeadWise Foundation",
+  title: "More Than a Promotion | Maya’s Cybersecurity Story | LeadWise",
+  alternates: { canonical: "/stories/more-than-a-promotion" },
   description: "Maya’s promotion after tuition-free cybersecurity training gave her time to watch her son play basketball for the first time.",
 };
 
@@ -29,6 +31,15 @@ export default function MayaStory() {
           <a className={s.link} href="/#impact"><ArrowLeft size={18} aria-hidden /> Our impact</a>
         </header>
         <main className={s.wrap}>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: headline + " " + subtitle,
+            description: metadata.description,
+            mainEntityOfPage: siteUrl + metadata.alternates.canonical,
+            image: siteUrl + "/images/maya-basketball.webp",
+            publisher: organization,
+          }) }} />
           <article className={story.article}>
             <div className={story.hero}>
               <div>

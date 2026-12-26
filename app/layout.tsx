@@ -1,3 +1,4 @@
+import { siteUrl } from './seo'
 import Script from 'next/script'
 import './globals.css'
 import './site-fonts.css'
@@ -5,7 +6,8 @@ import type { Metadata, Viewport } from 'next'
 import { Analytics } from "@vercel/analytics/next"
 
 export const metadata: Metadata = {
-  title: 'LeadWise - Igniting Change Through Leadership',
+  metadataBase: new URL(siteUrl),
+  title: 'LeadWise Foundation',
   description: 'Transforming industries by addressing STEM leadership barriers and empowering marginalized voices.',
 }
 

@@ -1,3 +1,4 @@
+import { organization } from "./seo";
 import EmployerMarquee from "../components/EmployerMarquee";
 import LearningChart from "./LearningChart";
 import {
@@ -26,9 +27,10 @@ const geist = localFont({
   weight: "100 900",
 });
 export const metadata = {
-  title: "LeadWise Foundation | Human potential. Collective impact.",
+  title: "LeadWise Foundation | Career Training & Mentorship",
+  alternates: { canonical: "/" },
   description:
-    "Explore education, mentorship and industry partnerships that help people move from learning to earning.",
+    "Explore tuition-free Google Career Certificates, career coaching and mentorship through LeadWise Foundation. Learn how to get involved as a learner, mentor or employer.",
 };
 const give = "https://www.paypal.com/donate?hosted_button_id=P42LVGGTL8BYU";
 const services = "https://services.letsleadwise.org";
@@ -151,6 +153,12 @@ export default function Home() {
   return (
     <div className={geist.className}>
       <div className={s.site} id="top">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          ...organization,
+          email: "mentor@letsleadwise.org",
+          telephone: "+14692151049",
+        }) }} />
         <header className={s.wrap}>
           <a className={s.brand} href="#top">
             <Image
