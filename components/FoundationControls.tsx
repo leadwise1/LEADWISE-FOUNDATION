@@ -165,8 +165,6 @@ export function Voices() {
         </section>
       </article>
       <p>
-        Learners valued quick answers in the WhatsApp group and asked for
-        intermediate AI courses and cloud services modules.
       </p>
     </section>
   );
