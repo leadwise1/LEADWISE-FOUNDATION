@@ -42,9 +42,8 @@ export default function EmployerMarquee() {
       <h2>Your Google Career Certificate opens doors to 150+ top employers.</h2>
       <p className={styles.description}>
         Complete a Google Career Certificate through LeadWise and gain access to
-        CareerCircle, offering eligible graduates free one-on-one career coaching,
-        interview preparation, career support and a dedicated job board connecting
-        them with employers in the Google Career Certificates Employer Consortium.
+        one-on-one career coaching, interview preparation, career support and a dedicated job board connecting
+        you with employers in the Google Career Certificates Employer Consortium.
       </p>
       <div className={styles.heading}>
         <span>Connect with 150+ top employers, including:</span>
@@ -79,8 +78,6 @@ export default function EmployerMarquee() {
         </a>
       </div>
       <p className={styles.note}>
-        Employer network and career resources are provided through the Google
-        Career Certificates program and CareerCircle. Eligibility requirements apply.
       </p>
     </section>
   );
