@@ -523,10 +523,7 @@ export default function Home() {
               </div>
               <LearningChart />
               <small>
-                Coursera’s all-time summary was updated December 16, 2026 at 4:32 PM CST.
-                The chart covers only April through October 2026. Hours measure
-                time spent learning. They do not establish certification, job
-                placement or economic mobility.
+                Learner's time spent Learning
               </small>
             </section>
             <a href="/stories/more-than-a-promotion" className={s.learnerStory}>
