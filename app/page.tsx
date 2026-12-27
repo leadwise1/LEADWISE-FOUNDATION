@@ -504,68 +504,68 @@ export default function Home() {
               </div>
             </section>
             <Community />
-            <section className={s.impact} id="impact">
-              <p className={s.label}>
-                Coursera learning activity · All time as of December 16, 2026
-              </p>
-              <h2>Behind every number is a person showing up.</h2>
-              <div>
-                {[
-                  ["1,038.91", "Total recorded learning hours"],
-                  ["15.28", "Average Hours per Learner"],
-                  ["115.43", "Average Monthly Learning Hours"],
-                ].map(([value, title]) => (
-                  <p key={title}>
-                    <strong>{value}</strong>
-                    {title}
-                  </p>
-                ))}
-              </div>
-              <LearningChart />
-              <small>
-                Learner's time spent Learning
-              </small>
-            </section>
-            <a href="/stories/more-than-a-promotion" className={s.learnerStory}>
-              <Image src="/images/maya-basketball.webp" width={1448} height={1086} alt="" />
-              <div>
-                <p className={s.label}>Learner story</p>
-                <h2>More Than a Promotion</h2>
-                <p>How cybersecurity training gave one single mom her time back.</p>
-                <span className={s.link}>Read Maya’s story <ArrowUpRight size={18} aria-hidden /></span>
-              </div>
-            </a>
-            <Voices />
-            <section id="governance" className={s.split}>
-              <div>
-                <p className={s.label}>Governance &amp; transparency</p>
-                <h2>How we’re accountable.</h2>
-                <a
-                  className={s.credential}
-                  href="https://www.guidestar.org/profile/39-3296280"
-                >
-                  <Image
-                    src="/images/candid-2026.svg"
-                    width={108}
-                    height={108}
-                    alt="Candid Platinum Transparency 2026"
-                  />
-                  <span>
-                    2026 Candid Platinum Seal of Transparency{" "}
-                    <ArrowUpRight size={18} />
-                  </span>
-                </a>
-              </div>
-              <div>
+        <section className={s.impact} id="impact">
+            <p className={s.label}>Learner activity</p>
+            <h2>Behind every number is a person showing up.</h2>
+            <div>
+             {[
+               ["1,038.91", "Total recorded learning hours"],
+               ["15.28", "Average hours per learner"],
+               ["115.43", "Average monthly learning hours"],
+             ].map(([value, title]) => (
+               <p key={title}>
+                <strong>{value}</strong>
+                {title}
+             </p>
+           ))}
+        </div>
+        <LearningChart />
+        <small>Total learning hours over time.</small>
+     </section>
+         <a href="/stories/more-than-a-promotion" className={s.learnerStory}>
+           <Image
+             src="/images/maya-basketball.webp"
+             width={1448}
+             height={1086}
+             alt="A mother applauds from the stands as her son dribbles down the basketball court."
+         />
+         <div>
+           <p className={s.label}>Learner story</p>
+           <h2>More Than a Promotion: How Cybersecurity Training Gave a Single Mom Her Time Back</h2>
+           <p>A mother applauds from the stands as her son dribbles down the basketball court.</p>
+          <span className={s.link}>Read Maya’s story <ArrowUpRight size={18} aria-hidden /></span>
+        </div>
+      </a>
+        <Voices />
+           <section id="governance" className={s.split}>
+             <div>
+               <p className={s.label}>Governance &amp; transparency</p>
+               <h2>How we’re accountable.</h2>
+               <a
+                className={s.credential}
+                href="https://www.guidestar.org/profile/39-3296280"
+            >
+             <Image
+               src="/images/candid-2026.svg"
+               width={108}
+               height={108}
+               alt="Candid Platinum Transparency 2026"
+            />
+            <span>
+            2026 Candid Platinum Seal of Transparency <ArrowUpRight size={18} aria-hidden />
+          </span>
+        </a>
+      </div>   
+             <div>
                 <h3>LeadWise Foundation</h3>
                 <p>Registered 501(c)(3) nonprofit · EIN 39-3296280</p>
                 <LinkOut href="/about">Meet our leadership</LinkOut>
                 <details>
-                  <summary>Google Cloud &amp; Workspace credentials</summary>
-                  <p>
-                    LeadWise Foundation participates in Google’s partner programs.
-                    The levels below apply to specific products and activities.
-                  </p>
+                <summary>Google Cloud &amp; Workspace credentials</summary>
+                 <p>
+                   LeadWise Foundation participates in Google’s partner programs. The levels
+                   below apply to specific products and activities.
+                 </p>
                   <dl className={s.programs}>
                     <div>
                       <dt>Premier Level · Build · Global</dt>
