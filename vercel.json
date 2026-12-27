@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "letsleadwise.org" }],
+      "destination": "https://www.letsleadwise.org/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "letsleadwise.org" }],
+      "destination": "https://www.letsleadwise.org/:path*",
+      "permanent": true
+    }
+  ]
+}

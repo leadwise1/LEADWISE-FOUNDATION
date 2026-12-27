@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ArrowRight, CheckCircle, Users, Target, Zap, ShieldCheck } from 'lucide-react'
+import { ArrowRight, CheckCircle, Zap, ShieldCheck } from 'lucide-react'
 
 const CallToAction: React.FC = () => {
   const [email, setEmail] = useState('')

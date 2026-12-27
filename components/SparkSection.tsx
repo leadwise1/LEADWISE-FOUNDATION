@@ -45,7 +45,7 @@ const SparkSection: React.FC = () => {
 
           <div className="max-w-4xl mx-auto space-y-8">
           <p className="font-oswald text-lg lg:text-xl leading-relaxed font-light">
-            True innovation happens when every voice is heard—but most systems are designed to keep those voices out. At LeadWise, we address the 'leaky pipeline' by removing the obstacles that silence talent. Whether you are a parent transitioning careers or a student breaking cycles of economic hardship, we don't just offer 'help.' We offer a platform that transforms your existing potential into measurable economic power.           
+            True innovation happens when every voice is heard—but most systems are designed to keep those voices out. At LeadWise, we address the &apos;leaky pipeline&apos; by removing the obstacles that silence talent. Whether you are a parent transitioning careers or a student breaking cycles of economic hardship, we don&apos;t just offer &apos;help.&apos; We offer a platform that transforms your existing potential into measurable economic power.
            </p>
 
             {/* Services Button */}

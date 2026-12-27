@@ -39,10 +39,10 @@ const Reviews: React.FC = () => {
       <div className="container-custom">
         <div className="text-center mb-16">
           <h2 className="font-oswald text-4xl lg:text-5xl font-bold mb-6 text-navy">
-            We Don't Just Talk About Change : We Create It
+            We Don&apos;t Just Talk About Change : We Create It
           </h2>
           <p className="font-oswald text-lg lg:text-xl font-light text-navy max-w-3xl mx-auto leading-relaxed">
-            Hear from the leaders we've empowered who are now transforming their industries and communities.
+            Hear from the leaders we&apos;ve empowered who are now transforming their industries and communities.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ const Reviews: React.FC = () => {
                       ))}
                     </div>
                     <blockquote className="font-oswald text-lg lg:text-xl text-cream/90 leading-relaxed font-light italic">
-                      "{currentReview.content}"
+                      &quot;{currentReview.content}&quot;
                     </blockquote>
                   </div>
                   <div>
