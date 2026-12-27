@@ -60,7 +60,7 @@ export default function MayaStory() {
         </main>
         <footer className={story.credits}>
           <div className={s.wrap}>
-            Participant name changed to protect her privacy. This story reflects a real LeadWise learner’s experience. The image is AI-generated.
+            Participant name changed to protect her privacy. This story reflects a real LeadWise learner’s experience.
           </div>
         </footer>
       </div>
